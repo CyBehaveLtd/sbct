@@ -4,7 +4,7 @@ Every release of Secure Behaviour Change Techniques (SBCT) is listed here, newes
 
 ## [1.1.0] - 2026-12-28
 
-Adds the Secure Behaviours (SB) catalogue: the security behaviours that the techniques are meant to change, with ranked, evidenced links from each behaviour to the techniques that suit it. Release date to be set when it is tagged.
+Adds the Secure Behaviours (SB) catalogue: the security behaviours that the techniques are meant to change, with ranked, evidenced links from each behaviour to the techniques that suit it.
 
 ### Added
 
@@ -24,12 +24,12 @@ Adds the Secure Behaviours (SB) catalogue: the security behaviours that the tech
 
 ### Changed
 
-- Every technique's `status` is `published`. The `technique_status` vocabulary and the schema enum are now `published` and `deprecated`.
-- `meta.status`, `meta.ai_assistance` and the cautions of five brace extension techniques are reworded.
+- Every technique's `status` is `published`. The `technique_status` vocabulary and the schema enum are now `published` and `deprecated`; `draft`, `reviewed` and `validated` are gone. How well a technique is supported is its `evidence.status`, never its `status`. Under the rules in the README a changed enum is a major change; it is released in 1.1.0 by decision, and is the one exception. Code that validates records against the 1.0.0 schema must use the 1.1.0 schema.
+- `meta.status`, `meta.ai_assistance`, `meta.cite_as` and `meta.attribution_required` are reworded.
 
 ### Reworded
 
-- None.
+- The cautions of five brace extension techniques: `SBCT:1507` Refusal script, `SBCT:1509` Licence to stop, `SBCT:1510` Shared verification phrase, `SBCT:1511` Rehearsal cadence, `SBCT:1512` Clean exit.
 
 ### Deprecated
 

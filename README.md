@@ -2,7 +2,7 @@
 
 [![validate](https://github.com/CyBehaveLtd/sbct/actions/workflows/validate.yml/badge.svg)](https://github.com/CyBehaveLtd/sbct/actions/workflows/validate.yml)
 
-Secure Behaviour Change Techniques (SBCT) is a catalogue of 131 techniques for changing security behaviour, in 17 groups, built on the Secure Behaviour Change Ontology (SBCO). It is published by CyBehave Ltd. This repository is the only place the catalogue is edited.
+Secure Behaviour Change Techniques (SBCT) is a catalogue of 131 techniques for changing security behaviour, in 17 groups, built on the Secure Behaviour Change Ontology (SBCO). Alongside it, the Secure Behaviours (SB) catalogue holds 39 security behaviours in 6 domains, each linked to the techniques that suit it, ranked and with the evidence for each link. Both are published by CyBehave Ltd. This repository is the only place the catalogue is edited.
 
 More about SBCT, and how to use it: https://cybehave.com/sbct
 
@@ -63,7 +63,7 @@ The package has no runtime dependencies. Pin a release, and read the vocabularie
 
 ### As files
 
-Every [release](https://github.com/CyBehaveLtd/sbct/releases) carries the three JSON files, the CSV and `SHA256SUMS`. Check them after you download them:
+Every [release](https://github.com/CyBehaveLtd/sbct/releases) carries the five JSON files, the CSV and `SHA256SUMS`. Check them after you download them:
 
 ```sh
 sha256sum --check SHA256SUMS
@@ -102,10 +102,10 @@ If you show SBCT in a product:
 
 ## Versions
 
-SBCT uses [semantic versioning](https://semver.org). The version is in `meta.version` of both JSON files, and each release is tagged `vX.Y.Z`.
+SBCT uses [semantic versioning](https://semver.org). The catalogues and the ontology share one version, in `meta.version` of each of the three data files, and each release is tagged `vX.Y.Z`.
 
 - **Patch** (1.0.x): wording, examples, cautions, evidence and references.
-- **Minor** (1.x.0): new techniques, new groups and new optional fields.
+- **Minor** (1.x.0): new techniques, behaviours, groups or domains, and new optional fields.
 - **Major** (x.0.0): a removed or renamed field, a changed enum, or any change a consumer must write code for.
 
 An identifier is never changed and never reused. A technique that is withdrawn is marked `deprecated` and stays in the file. Every release has a dated entry in [CHANGELOG.md](CHANGELOG.md) that lists the techniques added, reworded or deprecated, by id.
