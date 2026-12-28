@@ -3,7 +3,7 @@
     "description": "Secure Behaviour Change Techniques (SBCT): a catalogue of techniques for changing security behaviour, with the Secure Behaviour Change Ontology (SBCO).",
     "type": "library",
     "keywords": ["security", "behaviour change", "security awareness", "security culture", "ontology", "dataset"],
-    "homepage": "https://cybehave.com/sbct",
+    "homepage": "https://cybehave.com/sbo",
     "license": "(CC-BY-4.0 AND MIT)",
     "authors": [
         {

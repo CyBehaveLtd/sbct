@@ -2,6 +2,24 @@
 
 Every release of Secure Behaviour Change Techniques (SBCT) is listed here, newest first. Each entry names the techniques added, reworded or deprecated, by id. Versions follow the rules in the [README](README.md#versions).
 
+## [1.1.1] - 2026-12-28
+
+Moves the catalogue's web address to https://cybehave.com/sbo, the one page that now holds the techniques and the secure behaviours. The old addresses, /sbct and /secure-behaviours, redirect there. No technique, behaviour, link or field changes.
+
+### Changed
+
+- The web address in `meta.cite_as` and `meta.attribution_required` of all three data files is https://cybehave.com/sbo. The credit line is otherwise unchanged: it still names SBCT v1.1.
+- The `homepage` in `composer.json`, the `url` in `CITATION.cff`, the README and the issue template point at https://cybehave.com/sbo.
+- The README's example credit line names v1.1, not v1.0.
+
+### Added
+
+- None.
+
+### Deprecated
+
+- None.
+
 ## [1.1.0] - 2026-12-28
 
 Adds the Secure Behaviours (SB) catalogue: the security behaviours that the techniques are meant to change, with ranked, evidenced links from each behaviour to the techniques that suit it.
