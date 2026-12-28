@@ -1,0 +1,3482 @@
+{
+ "meta": {
+  "title": "Secure Behaviours (SB): a catalogue of secure behaviours for Secure Behaviour Change Techniques (SBCT)",
+  "version": "1.1.0",
+  "date": "2026-12-28",
+  "status": "Published. A living catalogue: behaviours and their technique links are reviewed and evaluated continually, and improvements are released as new versions.",
+  "repository": "https://github.com/CyBehaveLtd/sbct",
+  "author": "Andy Wood, CyBehave Ltd",
+  "ai_assistance": "Written with AI assistance (Claude, Anthropic) from the sources listed.",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "(c) 2026 CyBehave Ltd",
+  "cite_as": "Wood, A. (2026). Secure Behaviour Change Techniques (SBCT), version 1.1. CyBehave Ltd. https://cybehave.com/sbct. https://github.com/CyBehaveLtd/sbct",
+  "attribution_required": "Any use must credit: Secure Behaviour Change Techniques (SBCT) v1.1, (c) 2026 CyBehave Ltd, https://cybehave.com/sbct, licensed under CC BY 4.0. Say if you changed it.",
+  "source_versions": {
+   "attack": "MITRE ATT&CK Enterprise v20, as served on https://attack.mitre.org on 2026-12-28",
+   "heroes_catalogue": "CyBehave Heroes behaviour catalogue CYB-BHV-001 to CYB-BHV-039, as on 2026-12-28"
+  },
+  "prefixes": {
+   "SB": "https://cybehave.com/ontology/sbct/behaviour/ (proposed)",
+   "SBD": "https://cybehave.com/ontology/sbct/domain/ (proposed)",
+   "SBCT": "https://cybehave.com/ontology/sbct/technique/ (proposed)",
+   "SBCO": "https://cybehave.com/ontology/sbco/ (proposed)"
+  },
+  "references": "References are keys into the references of sbct-techniques.json, one shared list for the whole release.",
+  "counts": {
+   "domains": 6,
+   "behaviours": 39
+  }
+ },
+ "domains": [
+  {
+   "id": "SBD:01",
+   "label": "Authentication and access",
+   "description": "Password, MFA, session and credential practices.",
+   "behaviours": [
+    "SB:0101",
+    "SB:0102",
+    "SB:0103",
+    "SB:0104",
+    "SB:0105",
+    "SB:0106",
+    "SB:0107"
+   ]
+  },
+  {
+   "id": "SBD:02",
+   "label": "Phishing and social engineering",
+   "description": "Recognising, reporting and resisting deception.",
+   "behaviours": [
+    "SB:0201",
+    "SB:0202",
+    "SB:0203",
+    "SB:0204",
+    "SB:0205"
+   ]
+  },
+  {
+   "id": "SBD:03",
+   "label": "Data handling",
+   "description": "Classification, sharing, and disposal of sensitive data.",
+   "behaviours": [
+    "SB:0301",
+    "SB:0302",
+    "SB:0303",
+    "SB:0304",
+    "SB:0305",
+    "SB:0306",
+    "SB:0307",
+    "SB:0308"
+   ]
+  },
+  {
+   "id": "SBD:04",
+   "label": "Device and endpoint",
+   "description": "Keeping work devices updated, approved, and secure.",
+   "behaviours": [
+    "SB:0401",
+    "SB:0402",
+    "SB:0403",
+    "SB:0404",
+    "SB:0405",
+    "SB:0406"
+   ]
+  },
+  {
+   "id": "SBD:05",
+   "label": "Incident awareness and reporting",
+   "description": "Reporting incidents, near-misses, and blocked work.",
+   "behaviours": [
+    "SB:0501",
+    "SB:0502",
+    "SB:0503",
+    "SB:0504",
+    "SB:0505"
+   ]
+  },
+  {
+   "id": "SBD:06",
+   "label": "Team and security culture",
+   "description": "Sharing, challenging, and supporting one another.",
+   "behaviours": [
+    "SB:0601",
+    "SB:0602",
+    "SB:0603",
+    "SB:0604",
+    "SB:0605",
+    "SB:0606",
+    "SB:0607",
+    "SB:0608"
+   ]
+  }
+ ],
+ "behaviours": [
+  {
+   "id": "SB:0101",
+   "legacy_id": "CYB-BHV-001",
+   "label": "Unique passwords in the password manager",
+   "definition": "Use unique passwords across work accounts, stored in the approved password manager.",
+   "domain": "SBD:01",
+   "actor": "everyone",
+   "decision_moment": "Creating or changing the password for a work account",
+   "moment_designer": "organisation",
+   "target": "Work account passwords",
+   "frequency": "continuous",
+   "primary_driver": "Physical capability",
+   "contagion": "simple",
+   "peer_observable": false,
+   "threats": [
+    {
+     "id": "T1110.004",
+     "label": "Brute Force: Credential Stuffing"
+    }
+   ],
+   "measures": [
+    {
+     "label": "Password manager audit or periodic credential hygiene check",
+     "type": "audit"
+    }
+   ],
+   "references": [
+    "florencio2007",
+    "pearman2017"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:1001",
+     "rank": 1,
+     "driver": "Physical capability",
+     "fit": "primary",
+     "rationale": "Practising saving and retrieving a generated password until it is routine builds the skill the habit depends on.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0905",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Issuing the approved password manager makes a unique, stored password possible in the first place.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0601",
+     "rank": 3,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Someone on hand at setup removes the first-use problems that make people give up and reuse a password.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0803",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Browser and sign-in integration makes saving a generated password easier than typing a remembered one.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0102",
+   "legacy_id": "CYB-BHV-002",
+   "label": "Turn on multi-factor authentication",
+   "definition": "Enable multi-factor authentication on every work account that offers it.",
+   "domain": "SBD:01",
+   "actor": "everyone",
+   "decision_moment": "Being offered multi-factor sign-in on a work account",
+   "moment_designer": "organisation",
+   "target": "Work accounts",
+   "frequency": "triggered",
+   "primary_driver": "Physical opportunity",
+   "contagion": "simple",
+   "peer_observable": false,
+   "threats": [
+    {
+     "id": "T1078",
+     "label": "Valid Accounts"
+    }
+   ],
+   "measures": [
+    {
+     "label": "Enrolment reporting from the identity provider",
+     "type": "telemetry"
+    }
+   ],
+   "references": [
+    "reese2019",
+    "das2014b",
+    "colnago2018"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0801",
+     "rank": 1,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Enrolling accounts in multi-factor sign-in by default means it is on unless someone actively turns it off.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0803",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "A short enrolment with a familiar method, such as an app push, removes the effort that delays it.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0807",
+     "rank": 3,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Completing enrolment in a step people already take, such as collecting a laptop, means no separate task to forget.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0601",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Hands-on help at enrolment fixes device and app problems on the spot.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0701",
+     "rank": 5,
+     "driver": "Physical opportunity",
+     "fit": "caution",
+     "rationale": "A prompt at sign-in can catch accounts the default missed, but a prompt shown at every sign-in is soon ignored.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0103",
+   "legacy_id": "CYB-BHV-003",
+   "label": "Lock the screen when leaving the device",
+   "definition": "Lock the screen before leaving the device unattended in any shared space.",
+   "domain": "SBD:01",
+   "actor": "everyone",
+   "decision_moment": "Stepping away from a device in a shared space",
+   "moment_designer": "ambient",
+   "target": "Work devices",
+   "frequency": "continuous",
+   "primary_driver": "Automatic motivation",
+   "contagion": "simple",
+   "peer_observable": true,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Observation by colleagues",
+     "type": "observation"
+    },
+    {
+     "label": "Endpoint auto-lock telemetry",
+     "type": "telemetry"
+    },
+    {
+     "label": "Self-report",
+     "type": "self_report"
+    }
+   ],
+   "references": [
+    "furnell2018",
+    "egelman2015"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:1003",
+     "rank": 1,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "Tying the lock to standing up from the desk turns it into an automatic habit rather than a decision.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0103",
+     "rank": 2,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "An if-then plan, such as \"if I stand up, I press the lock keys\", gives the habit a fixed trigger.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0703",
+     "rank": 3,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "A small visible cue at the desk reminds people while the habit is forming.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0801",
+     "rank": 4,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "A short automatic lock is the backstop for the times the habit fails.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0104",
+   "legacy_id": "CYB-BHV-004",
+   "label": "Keep credentials private",
+   "definition": "Keep work credentials private and never share them with a colleague, even under time pressure.",
+   "domain": "SBD:01",
+   "actor": "everyone",
+   "decision_moment": "A colleague asks to use your sign-in, often under time pressure",
+   "moment_designer": "ambient",
+   "target": "Work credentials",
+   "frequency": "continuous",
+   "primary_driver": "Reflective motivation",
+   "contagion": "complex",
+   "peer_observable": true,
+   "threats": [
+    {
+     "id": "T1078",
+     "label": "Valid Accounts"
+    }
+   ],
+   "measures": [
+    {
+     "label": "Pulse survey",
+     "type": "self_report"
+    },
+    {
+     "label": "Patterns in incident reports",
+     "type": "records"
+    }
+   ],
+   "references": [
+    "bulgurcu2010",
+    "herath2009",
+    "adams1999"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0401",
+     "rank": 1,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Explaining that a shared sign-in breaks the audit trail and exposes colleagues' and customers' data gives a reason to refuse, even under time pressure.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0910",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Sharing usually meets a real need for access, so a fast legitimate route to that access removes the reason to share.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0303",
+     "rank": 3,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "A rule of thumb, \"never share, send them to the service desk\", is easy to recall under pressure.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1201",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "caution",
+     "rationale": "Stating the consequences can deter sharing, but heavy emphasis pushes it out of sight. Read its cautions first.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0105",
+   "legacy_id": "CYB-BHV-005",
+   "label": "Report suspected credential compromise",
+   "definition": "Report suspected credential compromise within the published timeframe.",
+   "domain": "SBD:01",
+   "actor": "everyone",
+   "decision_moment": "Suspecting that a password or account has been exposed",
+   "moment_designer": "ambient",
+   "target": "Work accounts",
+   "frequency": "triggered",
+   "primary_driver": "Psychological capability",
+   "contagion": "complex",
+   "peer_observable": false,
+   "threats": [
+    {
+     "id": "T1078",
+     "label": "Valid Accounts"
+    }
+   ],
+   "measures": [
+    {
+     "label": "Time from the event to the service desk ticket",
+     "type": "records"
+    }
+   ],
+   "references": [
+    "posey2015",
+    "wall2017"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0304",
+     "rank": 1,
+     "driver": "Psychological capability",
+     "fit": "primary",
+     "rationale": "People report sooner when they recognise the signs, such as a reset they did not ask for or an unexpected sign-in alert.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1602",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "A one-step way to report a possible compromise removes the effort of finding out where to go.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1601",
+     "rank": 3,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "A promise of no blame for reporting your own exposure counters the fear that delays it.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0307",
+     "rank": 4,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Correcting the belief that a compromise only matters if money moves shows why a suspicion is worth reporting.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1604",
+     "rank": 5,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "A plan agreed in advance, \"if I entered my password somewhere I am unsure of, I change it and report\", cuts the delay after a suspected exposure.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1103",
+     "rank": 6,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Thanking a report that turns out to be harmless as warmly as a real one removes the fear of raising a false alarm.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0201",
+   "legacy_id": "CYB-BHV-006",
+   "label": "Report phishing emails",
+   "definition": "Report suspected phishing emails through the approved reporting channel, not by forwarding to colleagues.",
+   "domain": "SBD:02",
+   "actor": "everyone",
+   "decision_moment": "Receiving an email that looks suspicious",
+   "moment_designer": "adversary",
+   "target": "Suspicious emails",
+   "frequency": "triggered",
+   "primary_driver": "Physical opportunity",
+   "contagion": "simple",
+   "peer_observable": true,
+   "threats": [
+    {
+     "id": "T1566",
+     "label": "Phishing"
+    }
+   ],
+   "measures": [
+    {
+     "label": "Volume of reported emails and how many people report",
+     "type": "telemetry"
+    }
+   ],
+   "references": [
+    "jensen2017",
+    "vishwanath2011",
+    "kirlappos2012"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0905",
+     "rank": 1,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Installing the report button in every mail client, on desktop and phone, gives people the tool to report in place.",
+     "link_evidence": {
+      "status": "field",
+      "references": [
+       "lain2022"
+      ],
+      "note": "A large organisational field study of phishing found this helped. Checked as reported for the technique, not re-read for this pairing."
+     }
+    },
+    {
+     "technique": "SBCT:1602",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Making the report itself one step, with no forwarding or form, keeps it quick when the message is in front of them.",
+     "link_evidence": {
+      "status": "field",
+      "references": [
+       "lain2022"
+      ],
+      "note": "A large organisational field study of phishing found this helped. Checked as reported for the technique, not re-read for this pairing."
+     }
+    },
+    {
+     "technique": "SBCT:0304",
+     "rank": 3,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Knowing the usual signs of a phishing email helps people notice what to report.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1103",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Thanking a report that turns out to be harmless as warmly as a real one removes the fear of raising a false alarm.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0203",
+     "rank": 5,
+     "driver": "Automatic motivation",
+     "fit": "caution",
+     "rationale": "A quick thank-you after each report rewards it, but reporting can dip when acknowledgements stop. Read its cautions first.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1002",
+     "rank": 6,
+     "driver": "Psychological capability",
+     "fit": "caution",
+     "rationale": "Simulated phishing with feedback is common, but large field studies found little or no benefit. Never use it as the main technique.",
+     "link_evidence": {
+      "status": "field_negative",
+      "references": [
+       "lain2022",
+       "ho2025"
+      ],
+      "note": "Large field studies found embedded phishing training gave no benefit, or harm. Use only with feedback that people value, and never as the main technique."
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0202",
+   "legacy_id": "CYB-BHV-007",
+   "label": "Verify unexpected requests by a second channel",
+   "definition": "Verify unexpected payment, access, or data requests through a separately-initiated second channel before acting.",
+   "domain": "SBD:02",
+   "actor": "everyone",
+   "decision_moment": "Receiving an unexpected request to pay, change bank details, grant access or send data",
+   "moment_designer": "adversary",
+   "target": "Payment, access and data requests",
+   "frequency": "triggered",
+   "primary_driver": "Reflective motivation",
+   "contagion": "complex",
+   "peer_observable": true,
+   "threats": [
+    {
+     "id": "T1684.001",
+     "label": "Social Engineering: Impersonation"
+    }
+   ],
+   "measures": [
+    {
+     "label": "Process audit trail",
+     "type": "records"
+    },
+    {
+     "label": "Post-incident review",
+     "type": "audit"
+    }
+   ],
+   "references": [
+    "ferreira2015",
+    "williams2018"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:1501",
+     "rank": 1,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Deciding in advance that every unexpected payment or access request is verified first takes the choice out of the pressured moment.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1503",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Verifying through a contact the person already holds, never one in the request, defeats the attacker who controls the message.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1504",
+     "rank": 3,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "A rule with no exception for seniority or urgency leaves the attacker no exception to argue for.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1508",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Protecting anyone who invokes the check, even when the request was real, makes people willing to delay a senior colleague.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:0903",
+     "rank": 5,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "A second person checking payment and bank detail changes catches what one person under pressure misses.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0203",
+   "legacy_id": "CYB-BHV-008",
+   "label": "Pause on urgency, fear or authority",
+   "definition": "Pause before acting on messages that invoke urgency, fear, or authority pressure.",
+   "domain": "SBD:02",
+   "actor": "everyone",
+   "decision_moment": "A message presses for immediate action using urgency, fear or authority",
+   "moment_designer": "adversary",
+   "target": "Pressuring messages",
+   "frequency": "continuous",
+   "primary_driver": "Automatic motivation",
+   "contagion": "simple",
+   "peer_observable": false,
+   "threats": [
+    {
+     "id": "T1566",
+     "label": "Phishing"
+    },
+    {
+     "id": "T1684.001",
+     "label": "Social Engineering: Impersonation"
+    }
+   ],
+   "measures": [
+    {
+     "label": "Click rate and time to report in simulations",
+     "type": "telemetry"
+    }
+   ],
+   "references": [
+    "ferreira2015",
+    "vishwanath2011"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:1501",
+     "rank": 1,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "A rule decided in advance, \"urgent and unexpected means I check first\", replaces judgement in a moment built to remove clear thought.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1403",
+     "rank": 2,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "Teaching people to treat their own sense of urgency or fear as the signal to stop turns the attacker's lever into the cue.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1506",
+     "rank": 3,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "Rehearsing realistic pretexts lets people feel the pressure safely and practise pausing.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:0702",
+     "rank": 4,
+     "driver": "Automatic motivation",
+     "fit": "caution",
+     "rationale": "On email, a warning on outside messages can add a moment of doubt. It cannot be relied on, because attackers copy banners.",
+     "link_evidence": {
+      "status": "field",
+      "references": [
+       "lain2022"
+      ],
+      "note": "A large organisational field study of phishing found this helped. Checked as reported for the technique, not re-read for this pairing."
+     }
+    },
+    {
+     "technique": "SBCT:1002",
+     "rank": 5,
+     "driver": "Automatic motivation",
+     "fit": "caution",
+     "rationale": "Simulations can rehearse the pause, but large field studies found little or no benefit from typical phishing training.",
+     "link_evidence": {
+      "status": "field_negative",
+      "references": [
+       "lain2022",
+       "ho2025"
+      ],
+      "note": "Large field studies found embedded phishing training gave no benefit, or harm. Use only with feedback that people value, and never as the main technique."
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0204",
+   "legacy_id": "CYB-BHV-009",
+   "label": "Challenge unverified visitors",
+   "definition": "Challenge unverified visitors courteously in secure or restricted areas.",
+   "domain": "SBD:02",
+   "actor": "everyone",
+   "decision_moment": "Meeting someone without visible authorisation in a secure or restricted area",
+   "moment_designer": "adversary",
+   "target": "Visitors in restricted areas",
+   "frequency": "triggered",
+   "primary_driver": "Social opportunity",
+   "contagion": "complex",
+   "peer_observable": true,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Physical security observation",
+     "type": "observation"
+    },
+    {
+     "label": "Pulse question",
+     "type": "self_report"
+    }
+   ],
+   "references": [
+    "greitzer2014",
+    "kirlappos2014"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:1505",
+     "rank": 1,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "A rule the whole team holds, \"everyone here is escorted\", makes a challenge an act of the team, not a personal accusation.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1507",
+     "rank": 2,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "A short courteous script, such as \"can I help you find who you are meeting?\", makes the challenge easy to say.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1509",
+     "rank": 3,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "Standing permission to stop anyone without a badge, whoever they seem to be, reduces the fear of getting it wrong.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:0507",
+     "rank": 4,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "Agreeing as a team that challenging visitors is normal makes it expected rather than rude.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0301",
+   "legacy_id": "CYB-BHV-010",
+   "label": "Label sensitive documents",
+   "definition": "Apply the correct classification label when creating or saving sensitive documents.",
+   "domain": "SBD:03",
+   "actor": "everyone",
+   "decision_moment": "Creating or saving a document that holds sensitive information",
+   "moment_designer": "organisation",
+   "target": "Sensitive documents",
+   "frequency": "triggered",
+   "primary_driver": "Psychological capability",
+   "contagion": "simple",
+   "peer_observable": true,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Label coverage from data loss prevention tools",
+     "type": "telemetry"
+    }
+   ],
+   "references": [
+    "bulgurcu2010",
+    "daveiga2017"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0906",
+     "rank": 1,
+     "driver": "Psychological capability",
+     "fit": "primary",
+     "rationale": "A short guide in the save dialog showing which label fits which content removes the guesswork.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0809",
+     "rank": 2,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Marking the label that fits what the document contains as recommended teaches the right choice where it is made.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1401",
+     "rank": 3,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Few, clearly named labels make the choice quick and accurate.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0801",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "caution",
+     "rationale": "A default stops documents going unlabelled, but can replace judgement. Review what stays at the default.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0302",
+   "legacy_id": "CYB-BHV-011",
+   "label": "Share sensitive information through approved channels",
+   "definition": "Use approved channels only when sharing sensitive information with colleagues or third parties.",
+   "domain": "SBD:03",
+   "actor": "everyone",
+   "decision_moment": "Choosing how to send sensitive information to a colleague or a third party",
+   "moment_designer": "organisation",
+   "target": "Sensitive information in transit",
+   "frequency": "continuous",
+   "primary_driver": "Physical opportunity",
+   "contagion": "complex",
+   "peer_observable": true,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Shadow IT scan",
+     "type": "audit"
+    },
+    {
+     "label": "Adoption of approved channels",
+     "type": "telemetry"
+    }
+   ],
+   "references": [
+    "kirlappos2014",
+    "beautement2008"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0803",
+     "rank": 1,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "If the approved channel is the quickest way to share, people use it without being told.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0910",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Unapproved channels usually meet a need the approved ones do not, such as large files or external partners, so meeting it removes the workaround.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0909",
+     "rank": 3,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Blocking an unapproved channel while pointing to the approved one keeps work moving.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0409",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Explaining why the approved channel matters makes the rule feel worth following.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0303",
+   "legacy_id": "CYB-BHV-012",
+   "label": "Encrypt data on removable media",
+   "definition": "Encrypt sensitive data before transferring it to removable media or external drives.",
+   "domain": "SBD:03",
+   "actor": "everyone",
+   "decision_moment": "Copying sensitive data to a USB drive or external disk",
+   "moment_designer": "organisation",
+   "target": "Removable media",
+   "frequency": "triggered",
+   "primary_driver": "Physical capability",
+   "contagion": "simple",
+   "peer_observable": false,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Removable media event logs, where available",
+     "type": "telemetry"
+    }
+   ],
+   "references": [
+    "workman2008",
+    "herath2009"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0909",
+     "rank": 1,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Blocking copies to unencrypted media and offering encryption in the same place makes the secure route the only one that works.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1001",
+     "rank": 2,
+     "driver": "Physical capability",
+     "fit": "supporting",
+     "rationale": "Practising the encryption step with the real tool until it is routine builds the skill for the cases the block does not cover.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0801",
+     "rank": 3,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Encrypting removable media by default means the person does not have to remember to.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0905",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Supplying encrypted drives makes the secure option the one already in hand.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0304",
+   "legacy_id": "CYB-BHV-013",
+   "label": "Dispose of sensitive paper securely",
+   "definition": "Dispose of printed or physical sensitive information using approved methods only.",
+   "domain": "SBD:03",
+   "actor": "everyone",
+   "decision_moment": "Finishing with printed or physical sensitive information",
+   "moment_designer": "organisation",
+   "target": "Printed and physical information",
+   "frequency": "continuous",
+   "primary_driver": "Automatic motivation",
+   "contagion": "simple",
+   "peer_observable": true,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Walk-through checks and clean desk audits",
+     "type": "audit"
+    }
+   ],
+   "references": [
+    "padayachee2012",
+    "crossler2013"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:1003",
+     "rank": 1,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "Making confidential disposal part of the routine for any printed sensitive document makes it automatic.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0805",
+     "rank": 2,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "Confidential bins placed by printers and desks, and clearly marked, make the secure option the obvious one.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0803",
+     "rank": 3,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Bins close at hand remove the walk that tempts people to use the general bin.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0703",
+     "rank": 4,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "A cue at the printer reminds people where sensitive printouts go.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0401",
+   "legacy_id": "CYB-BHV-014",
+   "label": "Install security updates on time",
+   "definition": "Install offered security updates within the published window.",
+   "domain": "SBD:04",
+   "actor": "everyone",
+   "decision_moment": "Being offered a security update on a work device",
+   "moment_designer": "organisation",
+   "target": "Work devices and software",
+   "frequency": "triggered",
+   "primary_driver": "Reflective motivation",
+   "contagion": "simple",
+   "peer_observable": false,
+   "threats": [
+    {
+     "id": "T1203",
+     "label": "Exploitation for Client Execution"
+    }
+   ],
+   "measures": [
+    {
+     "label": "Patch compliance reporting",
+     "type": "telemetry"
+    }
+   ],
+   "references": [
+    "vaniea2014",
+    "fagan2015",
+    "mathur2016"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0801",
+     "rank": 1,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Installing updates automatically, with a restart window people can schedule, removes most of the decision.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0409",
+     "rank": 2,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Saying what each update fixes makes delay feel like the risk it is.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0708",
+     "rank": 3,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "A prompt to restart now, at a natural break, counters endless postponing.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0808",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Letting people book the restart now, for a time that suits them, means it happens without a later decision.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0402",
+   "legacy_id": "CYB-BHV-015",
+   "label": "Use approved applications",
+   "definition": "Use only organisation-approved applications for work tasks.",
+   "domain": "SBD:04",
+   "actor": "everyone",
+   "decision_moment": "Choosing a tool for a work task",
+   "moment_designer": "organisation",
+   "target": "Work applications",
+   "frequency": "continuous",
+   "primary_driver": "Social opportunity",
+   "contagion": "complex",
+   "peer_observable": true,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Shadow IT discovery",
+     "type": "audit"
+    },
+    {
+     "label": "Self-reported tool use",
+     "type": "self_report"
+    }
+   ],
+   "references": [
+    "kirlappos2014",
+    "silic2014"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0507",
+     "rank": 1,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "Teams that agree which tools they use make the approved ones the norm and unapproved ones the odd choice.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0910",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "People reach for unapproved tools to meet a real need, so an approved tool for that need removes the reason.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0803",
+     "rank": 3,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "A quick route to request a new tool keeps people from adopting one quietly.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0602",
+     "rank": 4,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "A named person to ask about a tool makes checking easier than guessing.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0403",
+   "legacy_id": "CYB-BHV-016",
+   "label": "Connect through the approved network or VPN",
+   "definition": "Connect to work systems only via the approved network or VPN.",
+   "domain": "SBD:04",
+   "actor": "everyone",
+   "decision_moment": "Connecting to work systems from outside the office",
+   "moment_designer": "organisation",
+   "target": "Network connections to work systems",
+   "frequency": "continuous",
+   "primary_driver": "Physical opportunity",
+   "contagion": "simple",
+   "peer_observable": false,
+   "threats": [
+    {
+     "id": "T1557",
+     "label": "Adversary-in-the-Middle"
+    }
+   ],
+   "measures": [
+    {
+     "label": "VPN connection logs and conditional access telemetry",
+     "type": "telemetry"
+    }
+   ],
+   "references": [
+    "posey2015",
+    "maitlo2019"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0801",
+     "rank": 1,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "An always-on VPN, or access that only works through it, means the secure connection is the default.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0803",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "A VPN that connects in one step removes the effort that tempts people to skip it.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0601",
+     "rank": 3,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Help with first setup on home and travel networks prevents early failures that lead to workarounds.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0409",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Explaining the risk of open networks makes the VPN feel worth using.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0404",
+   "legacy_id": "CYB-BHV-017",
+   "label": "Keep devices in sight in public",
+   "definition": "Keep work devices physically within sight or secured in public spaces.",
+   "domain": "SBD:04",
+   "actor": "everyone",
+   "decision_moment": "Working with a device in a public space",
+   "moment_designer": "ambient",
+   "target": "Work devices",
+   "frequency": "continuous",
+   "primary_driver": "Automatic motivation",
+   "contagion": "simple",
+   "peer_observable": true,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Pulse self-report",
+     "type": "self_report"
+    },
+    {
+     "label": "Review of incident history",
+     "type": "records"
+    }
+   ],
+   "references": [
+    "furnell2018",
+    "egelman2015"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:1003",
+     "rank": 1,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "Making \"laptop goes where I go\" the routine in public spaces makes it automatic.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0103",
+     "rank": 2,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "An if-then plan, such as \"if I leave the table, the laptop comes too or goes in the bag\", fixes the trigger.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1006",
+     "rank": 3,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "Travel breaks routines, so re-anchoring the habit after disruption keeps it going.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0403",
+     "rank": 4,
+     "driver": "Automatic motivation",
+     "fit": "caution",
+     "rationale": "Vivid accounts of device theft can raise attention, but fear-heavy framing backfires. Read its cautions first.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0501",
+   "legacy_id": "CYB-BHV-018",
+   "label": "Report security incidents on time",
+   "definition": "Report observed security incidents within the published service level.",
+   "domain": "SBD:05",
+   "actor": "everyone",
+   "decision_moment": "Noticing something that looks like a security incident",
+   "moment_designer": "ambient",
+   "target": "Security incidents",
+   "frequency": "triggered",
+   "primary_driver": "Psychological capability",
+   "contagion": "complex",
+   "peer_observable": true,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Median time from detection to report",
+     "type": "records"
+    }
+   ],
+   "references": [
+    "ahmad2014",
+    "shedden2016"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0304",
+     "rank": 1,
+     "driver": "Psychological capability",
+     "fit": "primary",
+     "rationale": "People report what they recognise, so knowing the signs of an incident is the first step.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1602",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "One clear way to report, from anywhere, removes the delay of finding out where to go.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1601",
+     "rank": 3,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "A promise that reporting is never blamed removes the fear of being wrong.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0301",
+     "rank": 4,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Showing exactly what to include in a report makes it quick and useful.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1103",
+     "rank": 5,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Thanking a report that turns out to be harmless as warmly as a real one removes the fear of raising a false alarm.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0502",
+   "legacy_id": "CYB-BHV-019",
+   "label": "Raise near misses",
+   "definition": "Raise near-miss observations even when no harm resulted.",
+   "domain": "SBD:05",
+   "actor": "everyone",
+   "decision_moment": "Noticing a security near miss that caused no harm",
+   "moment_designer": "ambient",
+   "target": "Near misses",
+   "frequency": "triggered",
+   "primary_driver": "Social opportunity",
+   "contagion": "complex",
+   "peer_observable": true,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Volume of near miss reports",
+     "type": "records"
+    },
+    {
+     "label": "Team rating of how safe it is to report",
+     "type": "self_report"
+    }
+   ],
+   "references": [
+    "kraemer2007",
+    "zhang2009"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:1606",
+     "rank": 1,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "A private, constructive conversation after someone raises a near miss shows it was the right thing to do.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1601",
+     "rank": 2,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "People raise a near miss only when they trust it will not be held against them.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1605",
+     "rank": 3,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Treating error as normal makes a near miss something to learn from, not hide.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1603",
+     "rank": 4,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "Circulating anonymised accounts of near misses that were caught shows the organisation wants to hear about them.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1602",
+     "rank": 5,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "A one-step channel makes raising a small near miss worth the effort.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0503",
+   "legacy_id": "CYB-BHV-020",
+   "label": "Ask for help when a rule blocks work",
+   "definition": "Seek guidance when a security rule is preventing legitimate work, rather than working around it silently.",
+   "domain": "SBD:05",
+   "actor": "everyone",
+   "decision_moment": "A security rule stops legitimate work",
+   "moment_designer": "organisation",
+   "target": "Security rules and controls",
+   "frequency": "triggered",
+   "primary_driver": "Reflective motivation",
+   "contagion": "complex",
+   "peer_observable": true,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Detection of workarounds",
+     "type": "audit"
+    },
+    {
+     "label": "Requests for guidance to the service desk",
+     "type": "records"
+    }
+   ],
+   "references": [
+    "beautement2008",
+    "kirlappos2014"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0602",
+     "rank": 1,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "A named person to ask when a rule blocks work gives people a route other than a workaround.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1107",
+     "rank": 2,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "If asking for help costs time or looks bad, people work around rules, so removing that penalty matters.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0908",
+     "rank": 3,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Removing controls that block work without adding security reduces the need to ask at all.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0909",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "A control that offers a way forward when it blocks keeps work moving without a workaround.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0601",
+   "legacy_id": "CYB-BHV-021",
+   "label": "Share lessons with the team",
+   "definition": "Share learnings from security incidents or near-misses with the immediate team.",
+   "domain": "SBD:06",
+   "actor": "everyone",
+   "decision_moment": "After a security incident or near miss",
+   "moment_designer": "ambient",
+   "target": "The immediate team",
+   "frequency": "triggered",
+   "primary_driver": "Social opportunity",
+   "contagion": "complex",
+   "peer_observable": true,
+   "threats": [],
+   "measures": [
+    {
+     "label": "After-action sharing rates and team learning logs",
+     "type": "records"
+    }
+   ],
+   "references": [
+    "edmondson1999",
+    "ashenden2016"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0507",
+     "rank": 1,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "A team agreement that lessons are shared, with a regular slot to do it, makes sharing expected.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1101",
+     "rank": 2,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "Thanking people who share a lesson rewards the sharing itself.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1603",
+     "rank": 3,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "Circulating anonymised accounts of attacks that were caught gives the team a model of what sharing looks like.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1601",
+     "rank": 4,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "Sharing a lesson from your own slip happens only where it will not lead to blame.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0602",
+   "legacy_id": "CYB-BHV-022",
+   "label": "Invite colleagues to security activities",
+   "definition": "Invite and encourage colleagues to engage with security community activities.",
+   "domain": "SBD:06",
+   "actor": "everyone",
+   "decision_moment": "A security community activity is coming up",
+   "moment_designer": "ambient",
+   "target": "Colleagues",
+   "frequency": "continuous",
+   "primary_driver": "Social opportunity",
+   "contagion": "complex",
+   "peer_observable": true,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Invitations to and attendance at community activities",
+     "type": "records"
+    }
+   ],
+   "references": [
+    "das2014b",
+    "dupuis2021"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:1706",
+     "rank": 1,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "A personal invitation from a colleague is a stronger social pull than a broadcast message.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1701",
+     "rank": 2,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "Starting with trusted, well-connected people lets invitations spread through the network.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0503",
+     "rank": 3,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "Champions who visibly take part show colleagues it is worth their time.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1101",
+     "rank": 4,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "Recognising those who bring others in rewards the inviting itself.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0603",
+   "legacy_id": "CYB-BHV-023",
+   "label": "Speak up about unsafe practice",
+   "definition": "Speak up about observed unsafe security practices in a constructive way.",
+   "domain": "SBD:06",
+   "actor": "everyone",
+   "decision_moment": "Seeing a colleague or team do something insecure",
+   "moment_designer": "ambient",
+   "target": "Colleagues and teams",
+   "frequency": "triggered",
+   "primary_driver": "Reflective motivation",
+   "contagion": "complex",
+   "peer_observable": true,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Psychological safety pulse",
+     "type": "self_report"
+    },
+    {
+     "label": "Themes in 360 feedback",
+     "type": "self_report"
+    }
+   ],
+   "references": [
+    "edmondson1999",
+    "ashenden2016",
+    "renaud2017"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0504",
+     "rank": 1,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Leaders who speak up about unsafe practice, and welcome it when others do, show it is safe.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1306",
+     "rank": 2,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Reframing speaking up as looking after colleagues, not reporting on them, reduces its social cost.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0507",
+     "rank": 3,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "A team agreement that raising concerns is expected turns it into the norm.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1304",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Building confidence to raise a concern constructively helps people who know what is wrong but hesitate.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0604",
+   "legacy_id": "CYB-BHV-024",
+   "label": "Help new starters with security",
+   "definition": "Support new starters in adopting the team's security practices during their first weeks.",
+   "domain": "SBD:06",
+   "actor": "everyone",
+   "decision_moment": "A new starter joins the team",
+   "moment_designer": "ambient",
+   "target": "New starters",
+   "frequency": "triggered",
+   "primary_driver": "Social opportunity",
+   "contagion": "complex",
+   "peer_observable": true,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Onboarding pairing logs and security induction completion",
+     "type": "records"
+    }
+   ],
+   "references": [
+    "das2014b",
+    "johnston2015"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0603",
+     "rank": 1,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "Pairing each new starter with a buddy gives a natural moment to pass on the team's security practices.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0302",
+     "rank": 2,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "Showing the practices as they happen teaches more than a document does.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0503",
+     "rank": 3,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "Champions who model the practices give new starters an example to follow.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1703",
+     "rank": 4,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "A short briefing pack gives the buddy the points to cover.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0605",
+   "legacy_id": "CYB-BHV-025",
+   "label": "Take part in security awareness activities",
+   "definition": "Take part in the security awareness activities your organisation runs.",
+   "domain": "SBD:06",
+   "actor": "everyone",
+   "decision_moment": "The organisation runs a briefing, campaign activity or drill",
+   "moment_designer": "organisation",
+   "target": "Security awareness activities",
+   "frequency": "triggered",
+   "primary_driver": "Social opportunity",
+   "contagion": "complex",
+   "peer_observable": true,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Attendance and completion of briefings, campaign activities and drills",
+     "type": "records"
+    },
+    {
+     "label": "Peer observation",
+     "type": "observation"
+    }
+   ],
+   "references": [
+    "das2014b",
+    "bulgurcu2010"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0503",
+     "rank": 1,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "Seeing respected colleagues take part makes taking part the thing people here do.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0907",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Time set aside for activities removes a common reason people miss them.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0504",
+     "rank": 3,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "Leaders who attend signal that the activities matter.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1706",
+     "rank": 4,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "A personal invitation from a peer adds a social reason to attend.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0606",
+   "legacy_id": "CYB-BHV-026",
+   "label": "Act on security advice",
+   "definition": "Act on the security advice you are sent rather than setting it aside to read later.",
+   "domain": "SBD:06",
+   "actor": "everyone",
+   "decision_moment": "Receiving security advice that asks for an action",
+   "moment_designer": "organisation",
+   "target": "Security communications",
+   "frequency": "continuous",
+   "primary_driver": "Reflective motivation",
+   "contagion": "simple",
+   "peer_observable": false,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Self-report across the recall window",
+     "type": "self_report"
+    },
+    {
+     "label": "Completion of the action the communication asked for",
+     "type": "records"
+    }
+   ],
+   "references": [
+    "herath2009",
+    "beautement2008"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:1406",
+     "rank": 1,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "A message with one action, not several, is easier to act on straight away.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0708",
+     "rank": 2,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "Asking people to act now, with the action one click away, stops the advice being set aside.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0402",
+     "rank": 3,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Showing why the advice matters to the reader makes it worth acting on.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0907",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Time to act on the advice removes the \"later\" that turns into never.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0305",
+   "legacy_id": "CYB-BHV-027",
+   "label": "Use approved AI tools only",
+   "definition": "Use only approved AI tools for work, and keep confidential information out of public ones.",
+   "domain": "SBD:03",
+   "actor": "everyone",
+   "decision_moment": "Wanting to use an AI tool for work, especially with confidential information",
+   "moment_designer": "ambient",
+   "target": "AI tools and confidential information",
+   "frequency": "continuous",
+   "primary_driver": "Reflective motivation",
+   "contagion": "complex",
+   "peer_observable": false,
+   "threats": [],
+   "measures": [
+    {
+     "label": "AI tool discovery and shadow IT scanning",
+     "type": "audit"
+    },
+    {
+     "label": "Data loss prevention interception on AI services",
+     "type": "telemetry"
+    },
+    {
+     "label": "Self-report",
+     "type": "self_report"
+    }
+   ],
+   "references": [
+    "kirlappos2014",
+    "silic2014"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0910",
+     "rank": 1,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "An approved AI tool that does what people need removes a common reason to use public ones.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0409",
+     "rank": 2,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Explaining what happens to information pasted into public AI tools makes the rule make sense.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0303",
+     "rank": 3,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "A rule of thumb, \"if you would not post it publicly, do not paste it\", is easy to apply.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0909",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Blocking public AI tools while pointing to the approved one keeps work moving.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0306",
+   "legacy_id": "CYB-BHV-028",
+   "label": "Check recipients and attachments before sending",
+   "definition": "Check the recipients and attachments before sending anything containing personal or confidential information.",
+   "domain": "SBD:03",
+   "actor": "everyone",
+   "decision_moment": "About to send something with personal or confidential information",
+   "moment_designer": "organisation",
+   "target": "Outgoing messages and attachments",
+   "frequency": "continuous",
+   "primary_driver": "Automatic motivation",
+   "contagion": "simple",
+   "peer_observable": false,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Volume of misdirected email incidents",
+     "type": "records"
+    },
+    {
+     "label": "Use of recall and undo send",
+     "type": "telemetry"
+    },
+    {
+     "label": "Self-report",
+     "type": "self_report"
+    }
+   ],
+   "references": [
+    "kraemer2007",
+    "padayachee2012"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:1402",
+     "rank": 1,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "A brief stop before sending interrupts autopilot, the moment a wrong recipient or attachment slips through.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0902",
+     "rank": 2,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "A short delay before the message leaves gives time to notice a mistake and recall it.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1003",
+     "rank": 3,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "Checking recipients before pressing send becomes automatic with a stable routine.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0701",
+     "rank": 4,
+     "driver": "Automatic motivation",
+     "fit": "caution",
+     "rationale": "A prompt when a message goes outside the organisation asks for a check at the right moment, but prompts are ignored once familiar.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0706",
+     "rank": 5,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "Varying the prompt keeps it from being ignored through habit.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0504",
+   "legacy_id": "CYB-BHV-029",
+   "label": "Report your own mistakes",
+   "definition": "Report your own security mistakes straight away.",
+   "domain": "SBD:05",
+   "actor": "everyone",
+   "decision_moment": "Realising you have made a security mistake",
+   "moment_designer": "ambient",
+   "target": "Your own security mistakes",
+   "frequency": "triggered",
+   "primary_driver": "Social opportunity",
+   "contagion": "complex",
+   "peer_observable": false,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Share of reports about the reporter's own actions, and time from action to report",
+     "type": "records"
+    },
+    {
+     "label": "Psychological safety pulse",
+     "type": "self_report"
+    }
+   ],
+   "references": [
+    "edmondson1999",
+    "kraemer2007"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:1601",
+     "rank": 1,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "People report their own mistakes only when they trust they will not be blamed for reporting.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1404",
+     "rank": 2,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "Reducing the shame attached to security mistakes removes a common reason to hide them.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1606",
+     "rank": 3,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "A supportive response to the first report shows others it is safe.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1607",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "An amnesty window for earlier mistakes brings out what people have been hiding.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0405",
+   "legacy_id": "CYB-BHV-030",
+   "label": "Report lost devices and paperwork",
+   "definition": "Report a lost or stolen device, or missing paperwork, as soon as you notice.",
+   "domain": "SBD:04",
+   "actor": "everyone",
+   "decision_moment": "Noticing that a device or paperwork is lost or stolen",
+   "moment_designer": "ambient",
+   "target": "Lost or stolen devices and paperwork",
+   "frequency": "triggered",
+   "primary_driver": "Reflective motivation",
+   "contagion": "complex",
+   "peer_observable": false,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Time from loss to report on loss tickets",
+     "type": "records"
+    },
+    {
+     "label": "Asset register reconciliation",
+     "type": "audit"
+    }
+   ],
+   "references": [
+    "posey2015",
+    "wall2017"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:1601",
+     "rank": 1,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "People delay reporting a loss when they fear blame, so a no-blame promise speeds reports.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1602",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "One number or form to report a loss, at any hour, removes the search for where to go.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0103",
+     "rank": 3,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "An if-then plan, \"if my laptop is missing, I report before I search\", sets the order of actions.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0401",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Knowing that a quick report lets IT protect colleagues' data gives a reason not to wait.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0205",
+   "legacy_id": "CYB-BHV-031",
+   "label": "Report suspicious calls, texts, QR codes and chats",
+   "definition": "Report suspicious phone calls, text messages, QR codes and chat approaches through the approved reporting channel.",
+   "domain": "SBD:02",
+   "actor": "everyone",
+   "decision_moment": "Being approached by phone, text, QR code or chat in a way that looks suspicious",
+   "moment_designer": "adversary",
+   "target": "Non-email approaches",
+   "frequency": "triggered",
+   "primary_driver": "Psychological capability",
+   "contagion": "simple",
+   "peer_observable": true,
+   "threats": [
+    {
+     "id": "T1566",
+     "label": "Phishing"
+    },
+    {
+     "id": "T1566.004",
+     "label": "Phishing: Spearphishing Voice"
+    }
+   ],
+   "measures": [
+    {
+     "label": "Reported approaches by channel, and the share not by email",
+     "type": "records"
+    }
+   ],
+   "references": [
+    "ferreira2015",
+    "williams2018"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0304",
+     "rank": 1,
+     "driver": "Psychological capability",
+     "fit": "primary",
+     "rationale": "Knowing the signs of a call, text, QR code or chat approach lets people recognise it as one.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1502",
+     "rank": 2,
+     "driver": "Psychological capability",
+     "fit": "primary",
+     "rationale": "Defining exactly which approaches count, such as any unexpected request for codes or payment, makes the trigger clear.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1506",
+     "rank": 3,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Rehearsing realistic phone and chat pretexts makes them easier to spot under pressure.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1602",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "A one-step way to report approaches outside email removes the uncertainty about where to send them.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1503",
+     "rank": 5,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Checking through a known contact before acting defeats an approach that impersonates someone.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0106",
+   "legacy_id": "CYB-BHV-032",
+   "label": "Ask for unneeded access to be removed",
+   "definition": "Ask for access that is no longer needed to be removed, including a leaver's or a mover's.",
+   "domain": "SBD:01",
+   "actor": "everyone",
+   "decision_moment": "Access is no longer needed, including when someone leaves or moves role",
+   "moment_designer": "organisation",
+   "target": "Access rights",
+   "frequency": "triggered",
+   "primary_driver": "Physical opportunity",
+   "contagion": "complex",
+   "peer_observable": true,
+   "threats": [
+    {
+     "id": "T1078",
+     "label": "Valid Accounts"
+    }
+   ],
+   "measures": [
+    {
+     "label": "Access review findings",
+     "type": "audit"
+    },
+    {
+     "label": "Time from leaver or mover date to removal, and user-raised removal requests",
+     "type": "records"
+    }
+   ],
+   "references": [
+    "posey2015",
+    "padayachee2012"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0807",
+     "rank": 1,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Adding the access check to steps that already happen, such as a leaver form or a role change, makes it hard to forget.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1204",
+     "rank": 2,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Naming who must ask for removal, such as the line manager, means it is someone's job.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0704",
+     "rank": 3,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "A prompt at the moment someone leaves or moves asks for the action when it is relevant.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0803",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "A simple removal request makes it quicker than leaving access in place.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0107",
+   "legacy_id": "CYB-BHV-033",
+   "label": "Refuse sign-in approvals you did not start",
+   "definition": "Refuse any sign-in or multi-factor approval request you did not start yourself, and report it.",
+   "domain": "SBD:01",
+   "actor": "everyone",
+   "decision_moment": "A sign-in or multi-factor approval request arrives that you did not start",
+   "moment_designer": "adversary",
+   "target": "Sign-in and multi-factor approval requests",
+   "frequency": "triggered",
+   "primary_driver": "Psychological capability",
+   "contagion": "simple",
+   "peer_observable": false,
+   "threats": [
+    {
+     "id": "T1621",
+     "label": "Multi-Factor Authentication Request Generation"
+    }
+   ],
+   "measures": [
+    {
+     "label": "Denied and reported push requests in identity provider logs",
+     "type": "telemetry"
+    },
+    {
+     "label": "Push request floods that ended in an approval",
+     "type": "telemetry"
+    },
+    {
+     "label": "Self-report",
+     "type": "self_report"
+    }
+   ],
+   "references": [
+    "ferreira2015",
+    "kraemer2007"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:1502",
+     "rank": 1,
+     "driver": "Psychological capability",
+     "fit": "primary",
+     "rationale": "Defining the trigger, any approval request you did not start, makes it unmistakable.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1501",
+     "rank": 2,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "A rule decided in advance, \"not mine means deny and report\", removes judgement in the moment.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:0304",
+     "rank": 3,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Knowing how push-request floods work helps people see what is happening.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1512",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "After denying a request, one tap that reports it and hands it to the service desk gives a clear next step.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0307",
+   "legacy_id": "CYB-BHV-034",
+   "label": "Keep organisation details off social media",
+   "definition": "Keep details of the organisation's systems, suppliers and internal processes off public social media and professional networks.",
+   "domain": "SBD:03",
+   "actor": "everyone",
+   "decision_moment": "Posting about work on social media or a professional network",
+   "moment_designer": "ambient",
+   "target": "Public profiles and posts",
+   "frequency": "continuous",
+   "primary_driver": "Reflective motivation",
+   "contagion": "complex",
+   "peer_observable": false,
+   "threats": [
+    {
+     "id": "T1593.001",
+     "label": "Search Open Websites/Domains: Social Media"
+    },
+    {
+     "id": "T1591",
+     "label": "Gather Victim Org Information"
+    }
+   ],
+   "measures": [
+    {
+     "label": "Periodic open-source review of what staff profiles disclose",
+     "type": "audit"
+    },
+    {
+     "label": "Self-report",
+     "type": "self_report"
+    }
+   ],
+   "references": [
+    "ferreira2015",
+    "posey2015"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0402",
+     "rank": 1,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Showing how attackers use what staff post makes the risk personal.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0407",
+     "rank": 2,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Real cases where public posts enabled an attack make the risk concrete.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0303",
+     "rank": 3,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "A rule of thumb about what never goes online, such as systems, suppliers and processes, is easy to apply.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0507",
+     "rank": 4,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "A team agreement on what is shared publicly sets the norm.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0406",
+   "legacy_id": "CYB-BHV-035",
+   "label": "Hand unknown devices to IT",
+   "definition": "Hand any unknown USB stick, cable or device to IT instead of plugging it in.",
+   "domain": "SBD:04",
+   "actor": "everyone",
+   "decision_moment": "Finding an unknown USB stick, cable or device",
+   "moment_designer": "adversary",
+   "target": "Unknown devices",
+   "frequency": "triggered",
+   "primary_driver": "Psychological capability",
+   "contagion": "simple",
+   "peer_observable": true,
+   "threats": [
+    {
+     "id": "T1091",
+     "label": "Replication Through Removable Media"
+    },
+    {
+     "id": "T1200",
+     "label": "Hardware Additions"
+    }
+   ],
+   "measures": [
+    {
+     "label": "Devices handed in to IT",
+     "type": "records"
+    },
+    {
+     "label": "Removable media block events",
+     "type": "telemetry"
+    },
+    {
+     "label": "Peer observation",
+     "type": "observation"
+    }
+   ],
+   "references": [
+    "kraemer2007",
+    "padayachee2012"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0303",
+     "rank": 1,
+     "driver": "Psychological capability",
+     "fit": "primary",
+     "rationale": "A simple rule, \"never plug in what you did not bring, hand it to IT\", is easy to recall.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1502",
+     "rank": 2,
+     "driver": "Psychological capability",
+     "fit": "primary",
+     "rationale": "Defining the trigger, any unknown USB stick, cable or device, makes it clear when the rule applies.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1501",
+     "rank": 3,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "Deciding in advance what to do with a found device removes curiosity in the moment.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1602",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "An easy way to hand in a found device makes it the obvious thing to do.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0308",
+   "legacy_id": "CYB-BHV-036",
+   "label": "Check AI output before relying on it",
+   "definition": "Check AI-generated content for accuracy and sources before relying on it or passing it on.",
+   "domain": "SBD:03",
+   "actor": "everyone",
+   "decision_moment": "About to rely on, or pass on, content an AI tool produced",
+   "moment_designer": "ambient",
+   "target": "AI-generated content",
+   "frequency": "continuous",
+   "primary_driver": "Automatic motivation",
+   "contagion": "simple",
+   "peer_observable": false,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Self-report",
+     "type": "self_report"
+    },
+    {
+     "label": "Errors traced to unchecked AI output in incident and quality reviews",
+     "type": "audit"
+    }
+   ],
+   "references": [
+    "kraemer2007",
+    "beautement2008"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:1003",
+     "rank": 1,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "Making a check of facts and sources part of the routine for any AI output makes it automatic.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0303",
+     "rank": 2,
+     "driver": "Psychological capability",
+     "fit": "primary",
+     "rationale": "A rule of thumb, \"treat AI output as a draft\", sets the right expectation.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0307",
+     "rank": 3,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Correcting the belief that fluent AI output is accurate makes checking feel necessary.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0302",
+     "rank": 4,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Showing an AI output that looks right but is wrong teaches what to check for.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0607",
+   "legacy_id": "CYB-BHV-037",
+   "label": "Say when AI helped with the work",
+   "definition": "Say when work has been produced with the help of AI, where the organisation asks for it.",
+   "domain": "SBD:06",
+   "actor": "everyone",
+   "decision_moment": "Handing over work produced with AI help, where a policy asks for disclosure",
+   "moment_designer": "organisation",
+   "target": "Work produced with AI help",
+   "frequency": "continuous",
+   "primary_driver": "Social opportunity",
+   "contagion": "complex",
+   "peer_observable": false,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Self-report",
+     "type": "self_report"
+    },
+    {
+     "label": "Disclosure statements on documents where a policy requires them",
+     "type": "records"
+    }
+   ],
+   "references": [
+    "das2014b",
+    "kirlappos2014"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0507",
+     "rank": 1,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "A team agreement on when to say AI helped makes disclosure the norm.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0503",
+     "rank": 2,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "Champions who disclose their own AI use show it is normal and expected.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0807",
+     "rank": 3,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "A disclosure line in the document template piggybacks on a step people already take.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0409",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Explaining why disclosure matters makes the requirement make sense.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0505",
+   "legacy_id": "CYB-BHV-038",
+   "label": "Report unexpected AI behaviour",
+   "definition": "Report an AI tool that behaves unexpectedly, or a request to use one outside its approved purpose.",
+   "domain": "SBD:05",
+   "actor": "everyone",
+   "decision_moment": "An AI tool behaves unexpectedly, or someone asks to use one outside its approved purpose",
+   "moment_designer": "ambient",
+   "target": "AI tools",
+   "frequency": "triggered",
+   "primary_driver": "Psychological capability",
+   "contagion": "complex",
+   "peer_observable": true,
+   "threats": [],
+   "measures": [
+    {
+     "label": "AI-related reports through the incident channel",
+     "type": "records"
+    },
+    {
+     "label": "Peer observation",
+     "type": "observation"
+    }
+   ],
+   "references": [
+    "kirlappos2014",
+    "edmondson1999"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0304",
+     "rank": 1,
+     "driver": "Psychological capability",
+     "fit": "primary",
+     "rationale": "Knowing what unexpected AI behaviour looks like helps people recognise it.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1602",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "A one-step way to report an AI issue removes doubt about where to send it.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0307",
+     "rank": 3,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Correcting the belief that odd AI behaviour is normal makes it worth reporting.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1601",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "A no-blame promise covers people who report their own misuse.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1103",
+     "rank": 5,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Thanking a report that turns out to be harmless as warmly as a real one removes the fear of raising a false alarm.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0608",
+   "legacy_id": "CYB-BHV-039",
+   "label": "Complete role security training",
+   "definition": "Complete the security training set for your role, including any specialist or management training.",
+   "domain": "SBD:06",
+   "actor": "everyone",
+   "decision_moment": "Security training is set for your role",
+   "moment_designer": "organisation",
+   "target": "Role-based security training",
+   "frequency": "triggered",
+   "primary_driver": "Reflective motivation",
+   "contagion": "complex",
+   "peer_observable": false,
+   "threats": [],
+   "measures": [
+    {
+     "label": "Completion of role-assigned training within its window",
+     "type": "records"
+    },
+    {
+     "label": "Self-report",
+     "type": "self_report"
+    }
+   ],
+   "references": [
+    "bulgurcu2010",
+    "herath2009"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:0907",
+     "rank": 1,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Time set aside for training removes a common reason it is left incomplete.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0402",
+     "rank": 2,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Showing how the training applies to the person's own role makes it worth doing.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1204",
+     "rank": 3,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Naming who checks completion for each role means someone follows it up.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1206",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "caution",
+     "rationale": "Removing access until training is done drives completion, but can feel punitive and breed resentment. Use sparingly.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
+   "status": "published"
+  }
+ ]
+}

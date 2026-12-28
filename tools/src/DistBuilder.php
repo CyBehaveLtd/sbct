@@ -16,7 +16,7 @@ final class DistBuilder
     public const SUMS = 'SHA256SUMS';
 
     /** The JSON files whose checksums are published, in order. */
-    public const DATA_FILES = ['sbct-techniques.json', 'sbco-ontology.json', 'sbct-technique.schema.json'];
+    public const DATA_FILES = ['sbct-techniques.json', 'sbco-ontology.json', 'sbct-technique.schema.json', 'secure-behaviours.json', 'secure-behaviour.schema.json'];
 
     public const COLUMNS = [
         'id', 'group', 'label', 'definition', 'security_example', 'intervention_class', 'com_b',

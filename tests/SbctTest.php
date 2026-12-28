@@ -11,7 +11,7 @@ final class SbctTest extends TestCase
 {
     public function testEveryPathPointsAtAReadableFile(): void
     {
-        foreach ([Sbct::cataloguePath(), Sbct::ontologyPath(), Sbct::schemaPath(), Sbct::csvPath()] as $path) {
+        foreach ([Sbct::cataloguePath(), Sbct::ontologyPath(), Sbct::schemaPath(), Sbct::behavioursPath(), Sbct::behaviourSchemaPath(), Sbct::csvPath()] as $path) {
             self::assertFileIsReadable($path);
         }
     }

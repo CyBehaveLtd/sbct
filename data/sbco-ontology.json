@@ -1,17 +1,17 @@
 {
  "meta": {
   "title": "CyBehave Secure Behaviour Change Ontology (SBCO)",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "date": "2026-12-28",
-  "status": "First public draft. Not yet validated.",
+  "status": "Published. A living catalogue: techniques are tested and evaluated continually, and improvements are released as new versions.",
   "repository": "https://github.com/CyBehaveLtd/sbct",
   "author": "Andy Wood, CyBehave Ltd",
-  "ai_assistance": "Drafted with AI assistance (Claude, Anthropic) from the sources listed, and open to challenge.",
+  "ai_assistance": "Written with AI assistance (Claude, Anthropic) from the sources listed.",
   "licence": "CC BY 4.0",
   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
   "copyright": "(c) 2026 CyBehave Ltd",
-  "cite_as": "Wood, A. (2026). Secure Behaviour Change Techniques (SBCT), version 1.0. CyBehave Ltd. https://cybehave.com/sbct. https://github.com/CyBehaveLtd/sbct",
-  "attribution_required": "Any use must credit: Secure Behaviour Change Techniques (SBCT) v1.0, (c) 2026 CyBehave Ltd, https://cybehave.com/sbct, licensed under CC BY 4.0. Say if you changed it.",
+  "cite_as": "Wood, A. (2026). Secure Behaviour Change Techniques (SBCT), version 1.1. CyBehave Ltd. https://cybehave.com/sbct. https://github.com/CyBehaveLtd/sbct",
+  "attribution_required": "Any use must credit: Secure Behaviour Change Techniques (SBCT) v1.1, (c) 2026 CyBehave Ltd, https://cybehave.com/sbct, licensed under CC BY 4.0. Say if you changed it.",
   "attribution": "Maps to, and extends, the Behaviour Change Technique Ontology and the Behaviour Change Intervention Ontology (Human Behaviour-Change Project, UCL), licensed CC BY 4.0. Definitions here are CyBehave's own. BCT Taxonomy v1 (Michie et al., 2013) is cross-referenced by code number only.",
   "source_versions": {
    "bcto": "http://humanbehaviourchange.org/ontology/bcto.owl/2026-11-10",
@@ -178,6 +178,20 @@
    "id": "SBCO:ShieldStage",
    "label": "SHIELD stage",
    "definition": "One of the six stages of CyBehave's SHIELD method.",
+   "anchor": null,
+   "anchor_relation": null
+  },
+  {
+   "id": "SBCO:BehaviourDomain",
+   "label": "Behaviour domain",
+   "definition": "A set of secure behaviours about the same area of work. Used for navigation, not inference.",
+   "anchor": null,
+   "anchor_relation": null
+  },
+  {
+   "id": "SBCO:TechniqueSuitability",
+   "label": "Technique suitability",
+   "definition": "A record that one technique suits one target behaviour, with its rank, the barrier it addresses for that behaviour, how well it fits, why, and the evidence for the pairing.",
    "anchor": null,
    "anchor_relation": null
   }
@@ -349,6 +363,20 @@
    "label": "packages",
    "domain": "SBCO:Playbook",
    "range": "SBCO:Intervention",
+   "anchor": null
+  },
+  {
+   "id": "SBCO:inDomain",
+   "label": "in domain",
+   "domain": "SBCO:TargetBehaviour",
+   "range": "SBCO:BehaviourDomain",
+   "anchor": null
+  },
+  {
+   "id": "SBCO:suitsBehaviour",
+   "label": "suits behaviour",
+   "domain": "SBCO:Technique",
+   "range": "SBCO:TargetBehaviour",
    "anchor": null
   }
  ],
@@ -634,9 +662,111 @@
    }
   ],
   "technique_status": [
-   "draft",
-   "reviewed",
-   "validated",
+   "published",
+   "deprecated"
+  ],
+  "actor": [
+   {
+    "id": "everyone",
+    "label": "Everyone",
+    "definition": "Every person with a work account or access to the organisation's information, staff and contractors alike."
+   },
+   {
+    "id": "line_manager",
+    "label": "Line managers",
+    "definition": "People who manage others and approve their access, time or work."
+   },
+   {
+    "id": "security_champion",
+    "label": "Security Champions",
+    "definition": "Members of the Security Champions network, acting in that role."
+   },
+   {
+    "id": "finance_approver",
+    "label": "Finance approvers",
+    "definition": "People who set up, change or approve payments and supplier bank details."
+   },
+   {
+    "id": "it_administrator",
+    "label": "IT administrators",
+    "definition": "People with administrative rights over systems, accounts or devices."
+   },
+   {
+    "id": "service_desk",
+    "label": "Service desk",
+    "definition": "People who reset passwords, enrol devices or grant access on request."
+   }
+  ],
+  "frequency": [
+   {
+    "id": "continuous",
+    "label": "Continuous",
+    "definition": "A standing practice, kept up all the time."
+   },
+   {
+    "id": "triggered",
+    "label": "Triggered",
+    "definition": "Done when a specific event happens, such as a message, a request or a loss."
+   }
+  ],
+  "contagion": [
+   {
+    "id": "simple",
+    "label": "Simple",
+    "definition": "Spreads from one contact: seeing one other person do it is enough to try it, because it is private and low cost."
+   },
+   {
+    "id": "complex",
+    "label": "Complex",
+    "definition": "Spreads only with reinforcement from several contacts, because it is visible, costly or socially risky."
+   }
+  ],
+  "measure_type": [
+   {
+    "id": "telemetry",
+    "label": "System telemetry",
+    "definition": "Logged automatically by a system, such as an identity provider, an endpoint or a mail gateway."
+   },
+   {
+    "id": "records",
+    "label": "Records",
+    "definition": "Kept by a process, such as tickets, training records or an asset register."
+   },
+   {
+    "id": "audit",
+    "label": "Audit or review",
+    "definition": "Found by a periodic check, review or walk-through."
+   },
+   {
+    "id": "observation",
+    "label": "Observation",
+    "definition": "Seen by a colleague or an observer."
+   },
+   {
+    "id": "self_report",
+    "label": "Self-report",
+    "definition": "Reported by the person, in a survey or a pulse question."
+   }
+  ],
+  "fit": [
+   {
+    "id": "primary",
+    "label": "Primary",
+    "definition": "Works on the behaviour's main barrier at its decision moment. The first choice."
+   },
+   {
+    "id": "supporting",
+    "label": "Supporting",
+    "definition": "Helps alongside a primary technique, for example by working on a secondary barrier."
+   },
+   {
+    "id": "caution",
+    "label": "Use with care",
+    "definition": "Can help this behaviour but has a known risk here. Read its cautions before using it."
+   }
+  ],
+  "behaviour_status": [
+   "published",
    "deprecated"
   ]
  }

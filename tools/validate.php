@@ -8,6 +8,7 @@ declare(strict_types=1);
  */
 
 use CyBehave\Sbct\Sbct;
+use CyBehave\Sbct\Tools\BehaviourValidator;
 use CyBehave\Sbct\Tools\CatalogueValidator;
 use CyBehave\Sbct\Tools\Changelog;
 use CyBehave\Sbct\Tools\DistBuilder;
@@ -27,7 +28,10 @@ $read = static function (string $path): string {
 
 $catalogueJson = $read(Sbct::cataloguePath());
 $validator = new CatalogueValidator();
-$errors = $validator->validate($catalogueJson, $read(Sbct::ontologyPath()), $read(Sbct::schemaPath()));
+$ontologyJson = $read(Sbct::ontologyPath());
+$errors = $validator->validate($catalogueJson, $ontologyJson, $read(Sbct::schemaPath()));
+$behavioursJson = $read(Sbct::behavioursPath());
+$errors = [...$errors, ...(new BehaviourValidator())->validate($behavioursJson, $catalogueJson, $ontologyJson, $read(Sbct::behaviourSchemaPath()))];
 
 if ($errors === []) {
     try {
@@ -56,10 +60,13 @@ if ($errors !== []) {
 }
 
 $catalogue = json_decode($catalogueJson, true);
+$behaviours = json_decode($behavioursJson, true);
 printf(
-    "SBCT check passed: version %s, %d techniques in %d groups, %d references. dist/ is up to date.\n",
+    "SBCT check passed: version %s, %d techniques in %d groups, %d behaviours in %d domains, %d references. dist/ is up to date.\n",
     $catalogue['meta']['version'],
     count($catalogue['techniques']),
     count($catalogue['groups']),
+    count($behaviours['behaviours']),
+    count($behaviours['domains']),
     count($catalogue['references']),
 );
