@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use Secure Behaviour Change Techniques (SBCT), please cite it as below."
+type: dataset
+title: "Secure Behaviour Change Techniques (SBCT)"
+abstract: >-
+  A catalogue of techniques for changing security behaviour, written for
+  security, with the Secure Behaviour Change Ontology (SBCO). Each technique
+  carries a definition, a security example, an intervention class (nudge,
+  boost, brace or conventional), who designs the moment it suits, COM-B
+  components, intervention functions, timing, typical sources, a SHIELD stage,
+  a mapping to the Behaviour Change Technique Ontology, cautions and an
+  evidence status.
+authors:
+  - family-names: Wood
+    given-names: Andy
+    affiliation: "CyBehave Ltd"
+version: "1.0.0"
+date-released: "2026-12-28"
+license: CC-BY-4.0
+url: "https://cybehave.com/sbct"
+repository-code: "https://github.com/CyBehaveLtd/sbct"
+keywords:
+  - security behaviour
+  - behaviour change
+  - security culture
+  - human risk
+  - ontology
