@@ -1,0 +1,103 @@
+name: release
+
+# A tag vX.Y.Z publishes a GitHub release with the five assets.
+# Run it by hand (workflow_dispatch) for a dry run: it builds and uploads the same
+# assets as a workflow artifact and creates no release.
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag to rehearse, for example v1.0.0. Dry run: no release is created."
+        required: true
+
+permissions: {}
+
+jobs:
+  build:
+    name: build release assets
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    env:
+      TAG: ${{ github.event_name == 'push' && github.ref_name || inputs.tag }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install
+        run: composer install --no-interaction --no-progress --prefer-dist
+
+      - name: composer check
+        run: composer check
+
+      - name: Tests
+        run: composer test
+
+      - name: The tag must equal meta.version
+        run: |
+          if ! printf '%s' "$TAG" | grep -Eq '^v[0-9]+\.[0-9]+\.[0-9]+$'; then
+            echo "::error::The tag must look like vX.Y.Z."
+            exit 1
+          fi
+          version=$(php -r 'echo json_decode(file_get_contents("data/sbct-techniques.json"), true)["meta"]["version"];')
+          if [ "$TAG" != "v$version" ]; then
+            echo "::error::The tag $TAG does not match meta.version $version."
+            exit 1
+          fi
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+
+      - name: Rebuild dist/ and confirm nothing changed
+        run: |
+          composer build
+          git diff --exit-code -- dist/
+
+      - name: Collect the five assets
+        run: |
+          mkdir release
+          cp data/sbct-techniques.json data/sbco-ontology.json data/sbct-technique.schema.json release/
+          cp dist/sbct-techniques.csv dist/SHA256SUMS release/
+          (cd release && sha256sum --check --strict SHA256SUMS)
+          test "$(ls release | wc -l)" -eq 5
+          php tools/changelog-section.php "$VERSION" > release-notes.md
+          ls -l release release-notes.md
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: sbct-${{ env.VERSION }}
+          path: |
+            release/
+            release-notes.md
+          if-no-files-found: error
+          retention-days: 30
+
+  publish:
+    name: publish GitHub release
+    needs: build
+    if: github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      TAG: ${{ github.ref_name }}
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: sbct-*
+          merge-multiple: true
+
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$TAG" release/* \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "SBCT $TAG" \
+            --notes-file release-notes.md \
+            --verify-tag
