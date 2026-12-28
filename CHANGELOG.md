@@ -4,7 +4,7 @@ Every release of Secure Behaviour Change Techniques (SBCT) is listed here, newes
 
 ## [1.1.0] - 2026-12-28
 
-Adds the Secure Behaviours (SB) catalogue: the security behaviours that the techniques are meant to change, with a place for ranked, evidenced links from each behaviour to the techniques that suit it. Release date to be set when it is tagged.
+Adds the Secure Behaviours (SB) catalogue: the security behaviours that the techniques are meant to change, with ranked, evidenced links from each behaviour to the techniques that suit it. Release date to be set when it is tagged.
 
 ### Added
 
