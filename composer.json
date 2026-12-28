@@ -1,0 +1,54 @@
+{
+    "name": "cybehave/sbct",
+    "description": "Secure Behaviour Change Techniques (SBCT): a catalogue of techniques for changing security behaviour, with the Secure Behaviour Change Ontology (SBCO).",
+    "type": "library",
+    "keywords": ["security", "behaviour change", "security awareness", "security culture", "ontology", "dataset"],
+    "homepage": "https://cybehave.com/sbct",
+    "license": "(CC-BY-4.0 AND MIT)",
+    "authors": [
+        {
+            "name": "Andy Wood",
+            "role": "Author",
+            "homepage": "https://cybehave.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/CyBehaveLtd/sbct/issues",
+        "source": "https://github.com/CyBehaveLtd/sbct",
+        "security": "https://github.com/CyBehaveLtd/sbct/security/policy"
+    },
+    "require": {
+        "php": ">=8.1"
+    },
+    "require-dev": {
+        "opis/json-schema": "^2.4",
+        "phpunit/phpunit": "^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "CyBehave\\Sbct\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "CyBehave\\Sbct\\Tools\\": "tools/src/",
+            "CyBehave\\Sbct\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "check": "php tools/validate.php",
+        "build": "php tools/build.php",
+        "test": "phpunit"
+    },
+    "scripts-descriptions": {
+        "check": "Validate the catalogue, the ontology and dist/ against every rule. Fails with a clear message.",
+        "build": "Regenerate dist/sbct-techniques.csv and dist/SHA256SUMS from data/.",
+        "test": "Run the unit tests for the helper and the tools."
+    },
+    "config": {
+        "platform": {
+            "php": "8.3.0"
+        },
+        "sort-packages": true
+    }
+}
