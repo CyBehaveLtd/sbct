@@ -1,0 +1,225 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "SBCT technique record",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "label",
+  "group",
+  "definition",
+  "security_example",
+  "intervention_class",
+  "com_b",
+  "intervention_functions",
+  "moment_designer",
+  "timing",
+  "typical_sources",
+  "champion_deliverable",
+  "shield_stage",
+  "mapping",
+  "cautions",
+  "evidence",
+  "status"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^SBCT:[0-9]{4}$"
+  },
+  "label": {
+   "type": "string",
+   "minLength": 3
+  },
+  "group": {
+   "type": "string",
+   "pattern": "^SBCG:[0-9]{2}$"
+  },
+  "definition": {
+   "type": "string",
+   "minLength": 10
+  },
+  "security_example": {
+   "type": "string",
+   "minLength": 5
+  },
+  "intervention_class": {
+   "enum": [
+    "nudge",
+    "boost",
+    "brace",
+    "conventional"
+   ]
+  },
+  "com_b": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "enum": [
+     "Psychological capability",
+     "Physical capability",
+     "Physical opportunity",
+     "Social opportunity",
+     "Reflective motivation",
+     "Automatic motivation"
+    ]
+   }
+  },
+  "intervention_functions": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "enum": [
+     "Education",
+     "Persuasion",
+     "Incentivisation",
+     "Coercion",
+     "Training",
+     "Restriction",
+     "Environmental restructuring",
+     "Modelling",
+     "Enablement"
+    ]
+   }
+  },
+  "moment_designer": {
+   "enum": [
+    "organisation",
+    "ambient",
+    "adversary",
+    "any"
+   ]
+  },
+  "timing": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "enum": [
+     "before",
+     "at",
+     "after"
+    ]
+   }
+  },
+  "typical_sources": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "enum": [
+     "Security team",
+     "Programme lead or team",
+     "Security Champion",
+     "Line manager",
+     "Senior leader",
+     "System or tool (automated)",
+     "AI assistant",
+     "External expert"
+    ]
+   }
+  },
+  "champion_deliverable": {
+   "type": "boolean"
+  },
+  "shield_stage": {
+   "enum": [
+    "intervene",
+    "embed",
+    "diffuse"
+   ]
+  },
+  "mapping": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "match",
+    "bcto",
+    "bcttv1"
+   ],
+   "properties": {
+    "match": {
+     "enum": [
+      "closeMatch",
+      "broadMatch",
+      "relatedMatch",
+      "none"
+     ]
+    },
+    "bcto": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "id",
+       "label"
+      ],
+      "properties": {
+       "id": {
+        "type": "string",
+        "pattern": "^BCIO:[0-9]{6}$"
+       },
+       "label": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "bcttv1": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "code"
+      ],
+      "properties": {
+       "code": {
+        "type": "string",
+        "pattern": "^[0-9]{1,2}\\.[0-9]{1,2}$"
+       }
+      }
+     }
+    }
+   }
+  },
+  "cautions": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "evidence": {
+   "type": "object",
+   "required": [
+    "status",
+    "references"
+   ],
+   "properties": {
+    "status": {
+     "enum": [
+      "field",
+      "field_negative",
+      "field_abstract",
+      "online",
+      "component",
+      "proposed",
+      "not_assessed"
+     ]
+    },
+    "references": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "status": {
+   "enum": [
+    "draft",
+    "reviewed",
+    "validated",
+    "deprecated"
+   ]
+  }
+ }
+}

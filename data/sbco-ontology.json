@@ -1,0 +1,643 @@
+{
+ "meta": {
+  "title": "CyBehave Secure Behaviour Change Ontology (SBCO)",
+  "version": "1.0.0",
+  "date": "2026-12-28",
+  "status": "First public draft. Not yet validated.",
+  "repository": "https://github.com/CyBehaveLtd/sbct",
+  "author": "Andy Wood, CyBehave Ltd",
+  "ai_assistance": "Drafted with AI assistance (Claude, Anthropic) from the sources listed, and open to challenge.",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "(c) 2026 CyBehave Ltd",
+  "cite_as": "Wood, A. (2026). Secure Behaviour Change Techniques (SBCT), version 1.0. CyBehave Ltd. https://cybehave.com/sbct. https://github.com/CyBehaveLtd/sbct",
+  "attribution_required": "Any use must credit: Secure Behaviour Change Techniques (SBCT) v1.0, (c) 2026 CyBehave Ltd, https://cybehave.com/sbct, licensed under CC BY 4.0. Say if you changed it.",
+  "attribution": "Maps to, and extends, the Behaviour Change Technique Ontology and the Behaviour Change Intervention Ontology (Human Behaviour-Change Project, UCL), licensed CC BY 4.0. Definitions here are CyBehave's own. BCT Taxonomy v1 (Michie et al., 2013) is cross-referenced by code number only.",
+  "source_versions": {
+   "bcto": "http://humanbehaviourchange.org/ontology/bcto.owl/2026-11-10",
+   "bcio_upper": "http://humanbehaviourchange.org/ontology/bcio.owl/2025-03-28",
+   "repository": "https://github.com/HumanBehaviourChangeProject/ontologies",
+   "commit": "ebf9a2d0483f38719c38322a1867e556665844f2"
+  },
+  "prefixes": {
+   "SBCT": "https://cybehave.com/ontology/sbct/technique/ (proposed)",
+   "SBCG": "https://cybehave.com/ontology/sbct/group/ (proposed)",
+   "SBCO": "https://cybehave.com/ontology/sbco/ (proposed)",
+   "BCIO": "http://humanbehaviourchange.org/ontology/BCIO_"
+  }
+ },
+ "classes": [
+  {
+   "id": "SBCO:Technique",
+   "label": "Secure behaviour change technique",
+   "definition": "The smallest observable, repeatable part of an intervention that is meant to change a security behaviour.",
+   "anchor": "BCIO:033000",
+   "anchor_relation": "subClassOf"
+  },
+  {
+   "id": "SBCO:TechniqueGroup",
+   "label": "Technique group",
+   "definition": "A set of techniques that work in a similar way. Used for navigation, not inference.",
+   "anchor": null,
+   "anchor_relation": null
+  },
+  {
+   "id": "SBCO:Intervention",
+   "label": "Secure behaviour change intervention",
+   "definition": "A planned set of techniques, with its delivery, aimed at one security behaviour in one population.",
+   "anchor": "BCIO:003000",
+   "anchor_relation": "subClassOf"
+  },
+  {
+   "id": "SBCO:InterventionClass",
+   "label": "Intervention class",
+   "definition": "The route by which a technique works: nudge, boost, brace or conventional.",
+   "anchor": null,
+   "anchor_relation": null
+  },
+  {
+   "id": "SBCO:InterventionFunction",
+   "label": "Intervention function",
+   "definition": "One of the nine broad ways an intervention can change behaviour in the Behaviour Change Wheel.",
+   "anchor": "BCIO:003000",
+   "anchor_relation": "narrowerThan"
+  },
+  {
+   "id": "SBCO:TargetBehaviour",
+   "label": "Target behaviour",
+   "definition": "An observable action by a named actor, in a context, towards a target, at a time, that affects security.",
+   "anchor": "BCIO:036000",
+   "anchor_relation": "subClassOf"
+  },
+  {
+   "id": "SBCO:Actor",
+   "label": "Actor",
+   "definition": "The person, role or population whose behaviour is to change.",
+   "anchor": "BCIO:015000",
+   "anchor_relation": "relatedTo"
+  },
+  {
+   "id": "SBCO:DecisionMoment",
+   "label": "Decision moment",
+   "definition": "The point in a task at which the security behaviour is, or is not, performed.",
+   "anchor": null,
+   "anchor_relation": null
+  },
+  {
+   "id": "SBCO:MomentDesigner",
+   "label": "Moment designer",
+   "definition": "Who designed the decision moment: the organisation, nobody hostile, or an adversary.",
+   "anchor": null,
+   "anchor_relation": null
+  },
+  {
+   "id": "SBCO:Barrier",
+   "label": "Barrier or driver",
+   "definition": "A capability, opportunity or motivation factor that makes the behaviour less or more likely.",
+   "anchor": "BCIO:006000",
+   "anchor_relation": "relatedTo"
+  },
+  {
+   "id": "SBCO:MechanismOfAction",
+   "label": "Mechanism of action",
+   "definition": "The process through which a technique changes behaviour.",
+   "anchor": "BCIO:006000",
+   "anchor_relation": "equivalentTo"
+  },
+  {
+   "id": "SBCO:ModeOfDelivery",
+   "label": "Mode of delivery",
+   "definition": "The medium through which an intervention reaches people.",
+   "anchor": "BCIO:011000",
+   "anchor_relation": "equivalentTo"
+  },
+  {
+   "id": "SBCO:Source",
+   "label": "Source",
+   "definition": "Who or what delivers the intervention.",
+   "anchor": "BCIO:010000",
+   "anchor_relation": "equivalentTo"
+  },
+  {
+   "id": "SBCO:Schedule",
+   "label": "Schedule",
+   "definition": "When and how often the intervention is delivered, including its timing against the decision moment.",
+   "anchor": "BCIO:009000",
+   "anchor_relation": "equivalentTo"
+  },
+  {
+   "id": "SBCO:Setting",
+   "label": "Setting",
+   "definition": "The physical and social environment in which the intervention is delivered.",
+   "anchor": "BCIO:014000",
+   "anchor_relation": "equivalentTo"
+  },
+  {
+   "id": "SBCO:Threat",
+   "label": "Threat",
+   "definition": "The attacker technique that the security behaviour defends against. May carry a MITRE ATT&CK identifier.",
+   "anchor": null,
+   "anchor_relation": null
+  },
+  {
+   "id": "SBCO:SideEffect",
+   "label": "Side effect",
+   "definition": "An unintended result of using a technique, such as workarounds, fatigue or suppressed reporting.",
+   "anchor": "BCIO:037033",
+   "anchor_relation": "relatedTo"
+  },
+  {
+   "id": "SBCO:SelectionCriterion",
+   "label": "Selection criterion",
+   "definition": "A test applied before committing to an intervention. The APEASE criteria.",
+   "anchor": "BCIO:037001",
+   "anchor_relation": "equivalentTo"
+  },
+  {
+   "id": "SBCO:Evidence",
+   "label": "Evidence",
+   "definition": "A study finding that bears on whether a technique works for a security behaviour.",
+   "anchor": "BCIO:023000",
+   "anchor_relation": "relatedTo"
+  },
+  {
+   "id": "SBCO:Measure",
+   "label": "Measure",
+   "definition": "How the outcome behaviour is observed, and from which data source.",
+   "anchor": "BCIO:002000",
+   "anchor_relation": "relatedTo"
+  },
+  {
+   "id": "SBCO:Playbook",
+   "label": "Playbook",
+   "definition": "A reusable package of one or more interventions for a named behaviour, ready to deploy.",
+   "anchor": null,
+   "anchor_relation": null
+  },
+  {
+   "id": "SBCO:ShieldStage",
+   "label": "SHIELD stage",
+   "definition": "One of the six stages of CyBehave's SHIELD method.",
+   "anchor": null,
+   "anchor_relation": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "SBCO:inGroup",
+   "label": "in group",
+   "domain": "SBCO:Technique",
+   "range": "SBCO:TechniqueGroup",
+   "anchor": null
+  },
+  {
+   "id": "SBCO:hasClass",
+   "label": "has class",
+   "domain": "SBCO:Technique",
+   "range": "SBCO:InterventionClass",
+   "anchor": null
+  },
+  {
+   "id": "SBCO:servesFunction",
+   "label": "serves function",
+   "domain": "SBCO:Technique",
+   "range": "SBCO:InterventionFunction",
+   "anchor": null
+  },
+  {
+   "id": "SBCO:addresses",
+   "label": "addresses",
+   "domain": "SBCO:Technique",
+   "range": "SBCO:Barrier",
+   "anchor": null
+  },
+  {
+   "id": "SBCO:actsThrough",
+   "label": "acts through",
+   "domain": "SBCO:Technique",
+   "range": "SBCO:MechanismOfAction",
+   "anchor": null
+  },
+  {
+   "id": "SBCO:suitedToMoment",
+   "label": "suited to moment designed by",
+   "domain": "SBCO:Technique",
+   "range": "SBCO:MomentDesigner",
+   "anchor": null
+  },
+  {
+   "id": "SBCO:typicallyDeliveredBy",
+   "label": "typically delivered by",
+   "domain": "SBCO:Technique",
+   "range": "SBCO:Source",
+   "anchor": null
+  },
+  {
+   "id": "SBCO:usedInStage",
+   "label": "used in stage",
+   "domain": "SBCO:Technique",
+   "range": "SBCO:ShieldStage",
+   "anchor": null
+  },
+  {
+   "id": "SBCO:hasCaution",
+   "label": "has caution",
+   "domain": "SBCO:Technique",
+   "range": "SBCO:SideEffect",
+   "anchor": null
+  },
+  {
+   "id": "SBCO:supportedBy",
+   "label": "supported by",
+   "domain": "SBCO:Technique",
+   "range": "SBCO:Evidence",
+   "anchor": null
+  },
+  {
+   "id": "SBCO:hasPart",
+   "label": "has part",
+   "domain": "SBCO:Intervention",
+   "range": "SBCO:Technique",
+   "anchor": "BFO:0000051"
+  },
+  {
+   "id": "SBCO:targets",
+   "label": "targets",
+   "domain": "SBCO:Intervention",
+   "range": "SBCO:TargetBehaviour",
+   "anchor": "BCIOR:000013"
+  },
+  {
+   "id": "SBCO:deliveredVia",
+   "label": "delivered via",
+   "domain": "SBCO:Intervention",
+   "range": "SBCO:ModeOfDelivery",
+   "anchor": "BFO:0000119"
+  },
+  {
+   "id": "SBCO:hasSource",
+   "label": "has source",
+   "domain": "SBCO:Intervention",
+   "range": "SBCO:Source",
+   "anchor": "BCIOR:000003"
+  },
+  {
+   "id": "SBCO:hasSchedule",
+   "label": "has schedule",
+   "domain": "SBCO:Intervention",
+   "range": "SBCO:Schedule",
+   "anchor": "BFO:0000119"
+  },
+  {
+   "id": "SBCO:hasContext",
+   "label": "has context",
+   "domain": "SBCO:Intervention",
+   "range": "SBCO:Setting",
+   "anchor": "BCIOR:000004"
+  },
+  {
+   "id": "SBCO:screenedBy",
+   "label": "screened by",
+   "domain": "SBCO:Intervention",
+   "range": "SBCO:SelectionCriterion",
+   "anchor": null
+  },
+  {
+   "id": "SBCO:enactedBy",
+   "label": "enacted by",
+   "domain": "SBCO:TargetBehaviour",
+   "range": "SBCO:Actor",
+   "anchor": "BCIOR:000014"
+  },
+  {
+   "id": "SBCO:occursAt",
+   "label": "occurs at",
+   "domain": "SBCO:TargetBehaviour",
+   "range": "SBCO:DecisionMoment",
+   "anchor": null
+  },
+  {
+   "id": "SBCO:designedBy",
+   "label": "designed by",
+   "domain": "SBCO:DecisionMoment",
+   "range": "SBCO:MomentDesigner",
+   "anchor": null
+  },
+  {
+   "id": "SBCO:influencedBy",
+   "label": "influenced by",
+   "domain": "SBCO:TargetBehaviour",
+   "range": "SBCO:Barrier",
+   "anchor": "RO:0002559"
+  },
+  {
+   "id": "SBCO:defendsAgainst",
+   "label": "defends against",
+   "domain": "SBCO:TargetBehaviour",
+   "range": "SBCO:Threat",
+   "anchor": null
+  },
+  {
+   "id": "SBCO:measuredBy",
+   "label": "measured by",
+   "domain": "SBCO:TargetBehaviour",
+   "range": "SBCO:Measure",
+   "anchor": null
+  },
+  {
+   "id": "SBCO:packages",
+   "label": "packages",
+   "domain": "SBCO:Playbook",
+   "range": "SBCO:Intervention",
+   "anchor": null
+  }
+ ],
+ "vocabularies": {
+  "intervention_class": [
+   {
+    "id": "nudge",
+    "label": "Nudge",
+    "definition": "Changes the environment so that the secure choice is the easy one. Depends on the organisation owning the choice point. Levers: defaults, friction, salience, timing, social proof, feedback."
+   },
+   {
+    "id": "boost",
+    "label": "Boost",
+    "definition": "Builds a competence the person carries with them. Depends on a moment of clear thought, and on feedback."
+   },
+   {
+    "id": "brace",
+    "label": "Brace",
+    "definition": "Settles the response in advance: decided and rehearsed in a calm state, and held by a team, for a moment an attacker designs. A proposed third class (Wood, 2026), with a field trial designed and no results yet."
+   },
+   {
+    "id": "conventional",
+    "label": "Conventional",
+    "definition": "Works through information, incentives, rules or social and motivational support, not through choice architecture, competence or a pre-decided response."
+   }
+  ],
+  "moment_designer": [
+   {
+    "id": "organisation",
+    "definition": "The organisation designs the moment: it owns the default, the layout or the number of steps."
+   },
+   {
+    "id": "ambient",
+    "definition": "Nobody hostile designs the moment and the organisation does not control it. The person has time to think."
+   },
+   {
+    "id": "adversary",
+    "definition": "An attacker designs the moment, with urgency or authority attached."
+   },
+   {
+    "id": "any",
+    "definition": "Applies whoever designs the moment."
+   }
+  ],
+  "timing": [
+   {
+    "id": "before",
+    "definition": "Delivered ahead of the decision moment."
+   },
+   {
+    "id": "at",
+    "definition": "Delivered at the decision moment."
+   },
+   {
+    "id": "after",
+    "definition": "Delivered after the behaviour or its absence."
+   }
+  ],
+  "com_b": [
+   {
+    "label": "Psychological capability",
+    "bcio": "BCIO:037029"
+   },
+   {
+    "label": "Physical capability",
+    "bcio": "BCIO:006009"
+   },
+   {
+    "label": "Physical opportunity",
+    "bcio": "BCIO:006089"
+   },
+   {
+    "label": "Social opportunity",
+    "bcio": "BCIO:006090"
+   },
+   {
+    "label": "Reflective motivation",
+    "bcio": "BCIO:037031"
+   },
+   {
+    "label": "Automatic motivation",
+    "bcio": "BCIO:006134"
+   }
+  ],
+  "intervention_function": [
+   {
+    "label": "Education",
+    "bcio": "BCIO:037017"
+   },
+   {
+    "label": "Persuasion",
+    "bcio": "BCIO:037026"
+   },
+   {
+    "label": "Incentivisation",
+    "bcio": "BCIO:037022"
+   },
+   {
+    "label": "Coercion",
+    "bcio": "BCIO:037015"
+   },
+   {
+    "label": "Training",
+    "bcio": "BCIO:050000"
+   },
+   {
+    "label": "Restriction",
+    "bcio": "BCIO:037032"
+   },
+   {
+    "label": "Environmental restructuring",
+    "bcio": "BCIO:037020"
+   },
+   {
+    "label": "Modelling",
+    "bcio": "BCIO:037024"
+   },
+   {
+    "label": "Enablement",
+    "bcio": "BCIO:037019"
+   }
+  ],
+  "apease": [
+   {
+    "label": "Acceptability",
+    "bcio": "BCIO:037002"
+   },
+   {
+    "label": "Practicability",
+    "bcio": "BCIO:037028"
+   },
+   {
+    "label": "Effectiveness",
+    "bcio": "BCIO:037018"
+   },
+   {
+    "label": "Affordability",
+    "bcio": "BCIO:037003"
+   },
+   {
+    "label": "Side effects (spill-over)",
+    "bcio": "BCIO:037033"
+   },
+   {
+    "label": "Equity",
+    "bcio": "BCIO:037021"
+   }
+  ],
+  "source": [
+   {
+    "label": "Security team",
+    "bcio": null
+   },
+   {
+    "label": "Programme lead or team",
+    "bcio": null
+   },
+   {
+    "label": "Security Champion",
+    "bcio": "BCIO:010104"
+   },
+   {
+    "label": "Line manager",
+    "bcio": "BCIO:010005"
+   },
+   {
+    "label": "Senior leader",
+    "bcio": null
+   },
+   {
+    "label": "System or tool (automated)",
+    "bcio": null
+   },
+   {
+    "label": "AI assistant",
+    "bcio": null
+   },
+   {
+    "label": "External expert",
+    "bcio": null
+   }
+  ],
+  "mode_of_delivery": [
+   {
+    "label": "Face to face",
+    "bcio": "BCIO:011003"
+   },
+   {
+    "label": "Group-based",
+    "bcio": "BCIO:011057"
+   },
+   {
+    "label": "Video call",
+    "bcio": "BCIO:011023"
+   },
+   {
+    "label": "Email",
+    "bcio": "BCIO:011025"
+   },
+   {
+    "label": "Messaging",
+    "bcio": "BCIO:011024"
+   },
+   {
+    "label": "Website or intranet",
+    "bcio": "BCIO:011027"
+   },
+   {
+    "label": "In-application (computer)",
+    "bcio": "BCIO:011013"
+   },
+   {
+    "label": "Mobile application",
+    "bcio": "BCIO:011028"
+   },
+   {
+    "label": "Printed material",
+    "bcio": "BCIO:011005"
+   },
+   {
+    "label": "Environmental change",
+    "bcio": "BCIO:011033"
+   },
+   {
+    "label": "Gamification",
+    "bcio": "BCIO:011064"
+   }
+  ],
+  "shield_stage": [
+   "specify",
+   "hypothesise",
+   "intervene",
+   "embed",
+   "learn",
+   "diffuse"
+  ],
+  "mapping_match": [
+   {
+    "id": "closeMatch",
+    "definition": "The same technique, specialised to security."
+   },
+   {
+    "id": "broadMatch",
+    "definition": "The source technique is broader. This technique is a security-specific case of it."
+   },
+   {
+    "id": "relatedMatch",
+    "definition": "Related to the source technique but not a case of it."
+   },
+   {
+    "id": "none",
+    "definition": "No source technique. Native to this catalogue."
+   }
+  ],
+  "evidence_status": [
+   {
+    "id": "field",
+    "definition": "Supported by a security field study read in full for this version."
+   },
+   {
+    "id": "field_negative",
+    "definition": "A security field study read in full for this version found no benefit, or harm, from the common form of this technique."
+   },
+   {
+    "id": "field_abstract",
+    "definition": "A security field study reports support. Abstract and record only were checked for this version."
+   },
+   {
+    "id": "online",
+    "definition": "A security online study reports support. Abstract only was checked for this version."
+   },
+   {
+    "id": "component",
+    "definition": "A component of this technique has meta-analytic support outside security. Not read in full for this version, and not tested in security here."
+   },
+   {
+    "id": "proposed",
+    "definition": "Part of a CyBehave proposal that has not been tested as a class."
+   },
+   {
+    "id": "not_assessed",
+    "definition": "Security evidence not yet assessed. Most techniques are here: they are established in health and other fields, and transfer to security is assumed, not shown."
+   }
+  ],
+  "technique_status": [
+   "draft",
+   "reviewed",
+   "validated",
+   "deprecated"
+  ]
+ }
+}
