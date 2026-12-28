@@ -88,7 +88,7 @@ Each technique has these fields. The ontology's `vocabularies` hold every allowe
 | `mapping` | object | `match` (`closeMatch`, `broadMatch`, `relatedMatch` or `none`), `bcto` (published techniques by id and label) and `bcttv1` (BCT Taxonomy v1 code numbers only) |
 | `cautions` | string or null | Where the technique is known to backfire in security |
 | `evidence` | object | `status` (seven values, defined in the ontology) and `references` (keys into the catalogue's `references`) |
-| `status` | enum | `draft`, `reviewed`, `validated` or `deprecated` |
+| `status` | enum | `published` or `deprecated` |
 
 If you show SBCT in a product:
 

@@ -215,9 +215,7 @@
   },
   "status": {
    "enum": [
-    "draft",
-    "reviewed",
-    "validated",
+    "published",
     "deprecated"
    ]
   }

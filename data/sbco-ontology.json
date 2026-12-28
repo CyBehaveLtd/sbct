@@ -1,17 +1,17 @@
 {
  "meta": {
   "title": "CyBehave Secure Behaviour Change Ontology (SBCO)",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "date": "2026-12-28",
-  "status": "First public draft. Not yet validated.",
+  "status": "Published. A living catalogue: techniques are tested and evaluated continually, and improvements are released as new versions.",
   "repository": "https://github.com/CyBehaveLtd/sbct",
   "author": "Andy Wood, CyBehave Ltd",
-  "ai_assistance": "Drafted with AI assistance (Claude, Anthropic) from the sources listed, and open to challenge.",
+  "ai_assistance": "Written with AI assistance (Claude, Anthropic) from the sources listed.",
   "licence": "CC BY 4.0",
   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
   "copyright": "(c) 2026 CyBehave Ltd",
-  "cite_as": "Wood, A. (2026). Secure Behaviour Change Techniques (SBCT), version 1.0. CyBehave Ltd. https://cybehave.com/sbct. https://github.com/CyBehaveLtd/sbct",
-  "attribution_required": "Any use must credit: Secure Behaviour Change Techniques (SBCT) v1.0, (c) 2026 CyBehave Ltd, https://cybehave.com/sbct, licensed under CC BY 4.0. Say if you changed it.",
+  "cite_as": "Wood, A. (2026). Secure Behaviour Change Techniques (SBCT), version 1.1. CyBehave Ltd. https://cybehave.com/sbct. https://github.com/CyBehaveLtd/sbct",
+  "attribution_required": "Any use must credit: Secure Behaviour Change Techniques (SBCT) v1.1, (c) 2026 CyBehave Ltd, https://cybehave.com/sbct, licensed under CC BY 4.0. Say if you changed it.",
   "attribution": "Maps to, and extends, the Behaviour Change Technique Ontology and the Behaviour Change Intervention Ontology (Human Behaviour-Change Project, UCL), licensed CC BY 4.0. Definitions here are CyBehave's own. BCT Taxonomy v1 (Michie et al., 2013) is cross-referenced by code number only.",
   "source_versions": {
    "bcto": "http://humanbehaviourchange.org/ontology/bcto.owl/2026-11-10",
@@ -634,9 +634,7 @@
    }
   ],
   "technique_status": [
-   "draft",
-   "reviewed",
-   "validated",
+   "published",
    "deprecated"
   ]
  }
