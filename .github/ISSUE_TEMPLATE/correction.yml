@@ -1,0 +1,49 @@
+name: Correction or challenge
+description: Something in a technique is wrong, unclear, badly mapped or rated on weak evidence.
+title: "[SBCT:NNNN] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Pull requests that change the data are not accepted for now, so this form is the way to propose a change. See CONTRIBUTING.md.
+  - type: input
+    id: technique
+    attributes:
+      label: Technique id
+      description: For example SBCT:0702. If it affects several, list them.
+      placeholder: SBCT:0702
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part
+      multiple: true
+      options:
+        - Definition or example
+        - Intervention class (nudge, boost, brace, conventional)
+        - Moment designer
+        - COM-B or intervention functions
+        - Timing, sources or Champion delivery
+        - SHIELD stage
+        - Mapping to the Behaviour Change Technique Ontology
+        - Caution
+        - Evidence status or references
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+      description: What the technique says now, and what you think it should say.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: A study, report or field experience that supports the change. Give a reference or link where there is one.
+    validations:
+      required: true
