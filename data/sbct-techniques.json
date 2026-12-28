@@ -6433,6 +6433,191 @@
    "cite": "Renaud, K., Searle, R., & Dupuis, M. (2021). Shame in cyber security: Effective behavior modification tool or counterproductive foil? New Security Paradigms Workshop.",
    "doi": "10.1145/3498891.3498896",
    "read": "not read in full"
+  },
+  "florencio2007": {
+   "cite": "Florencio, D., & Herley, C. (2007). A large-scale study of web password habits. Proceedings of the 16th international conference on World Wide Web.",
+   "doi": "10.1145/1242572.1242661",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "pearman2017": {
+   "cite": "Pearman, S., Thomas, J., Naeini, P. E., Habib, H., Bauer, L., Christin, N., Cranor, L. F., Egelman, S., & Forget, A. (2017). Let's Go in for a Closer Look: Observing Passwords in Their Natural Habitat. Proceedings of the 2017 ACM SIGSAC Conference on Computer and Communications Security.",
+   "doi": "10.1145/3133956.3133973",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "reese2019": {
+   "cite": "Reese, K., Smith, T., Dutson, J., Armknecht, J., Cameron, J., & Seamons, K. (2019). A usability study of five two-factor authentication methods. SOUPS 2019.",
+   "url": "https://www.usenix.org/conference/soups2019/presentation/reese",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "colnago2018": {
+   "cite": "Colnago, J., Devlin, S., Oates, M., Swoopes, C., Bauer, L., Cranor, L., & Christin, N. (2018). \"It's not actually that horrible\": Exploring Adoption of Two-Factor Authentication at a University. Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems.",
+   "doi": "10.1145/3173574.3174030",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "furnell2018": {
+   "cite": "Furnell, S., Khern-am-nuai, W., Esmael, R., Yang, W., & Li, N. (2018). Enhancing security behaviour by supporting the user. Computers & Security, 75.",
+   "doi": "10.1016/j.cose.2018.01.016",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "egelman2015": {
+   "cite": "Egelman, S., & Peer, E. (2015). Scaling the Security Wall: Developing a Security Behavior Intentions Scale (SeBIS). Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems.",
+   "doi": "10.1145/2702123.2702249",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "bulgurcu2010": {
+   "cite": "Bulgurcu, B., Cavusoglu, H., & Benbasat, I. (2010). Information Security Policy Compliance: An Empirical Study of Rationality-Based Beliefs and Information Security Awareness1. MIS Quarterly, 34(3).",
+   "doi": "10.2307/25750690",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "herath2009": {
+   "cite": "Herath, T., & Rao, H. R. (2009). Protection motivation and deterrence: a framework for security policy compliance in organisations. European Journal of Information Systems, 18(2).",
+   "doi": "10.1057/ejis.2009.6",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "adams1999": {
+   "cite": "Adams, A., & Sasse, M. A. (1999). Users are not the enemy. Communications of the ACM, 42(12).",
+   "doi": "10.1145/322796.322806",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "posey2015": {
+   "cite": "Posey, C., Roberts, T. L., & Lowry, P. B. (2015). The Impact of Organizational Commitment on Insiders' Motivation to Protect Organizational Information Assets. Journal of Management Information Systems, 32(4).",
+   "doi": "10.1080/07421222.2015.1138374",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "wall2017": {
+   "cite": "Wall, J. D., & Buche, M. (2017). To fear or not to fear? A critical review and analysis of fear appeals in the information security context. Communications of the Association for Information Systems, 41.",
+   "doi": "10.17705/1cais.04113",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "jensen2017": {
+   "cite": "Jensen, M. L., Dinger, M., Wright, R. T., & Thatcher, J. B. (2017). Training to Mitigate Phishing Attacks Using Mindfulness Techniques. Journal of Management Information Systems, 34(2).",
+   "doi": "10.1080/07421222.2017.1334499",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "vishwanath2011": {
+   "cite": "Vishwanath, A., Herath, T., Chen, R., Wang, J., & Rao, H. R. (2011). Why do people get phished? Testing individual differences in phishing vulnerability within an integrated, information processing model. Decision Support Systems, 51(3).",
+   "doi": "10.1016/j.dss.2011.03.002",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "kirlappos2012": {
+   "cite": "Kirlappos, I., & Sasse, M. A. (2012). Security Education against Phishing: A Modest Proposal for a Major Rethink. IEEE Security & Privacy Magazine, 10(2).",
+   "doi": "10.1109/msp.2011.179",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "ferreira2015": {
+   "cite": "Ferreira, A., Coventry, L., & Lenzini, G. (2015). Principles of Persuasion in Social Engineering and Their Use in Phishing. Lecture Notes in Computer Science.",
+   "doi": "10.1007/978-3-319-20376-8_4",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "williams2018": {
+   "cite": "Williams, E. J., Hinds, J., & Joinson, A. N. (2018). Exploring susceptibility to phishing in the workplace. International Journal of Human-Computer Studies, 120.",
+   "doi": "10.1016/j.ijhcs.2018.06.004",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "greitzer2014": {
+   "cite": "Greitzer, F. L., Strozer, J. R., Cohen, S., Moore, A. P., Mundie, D., & Cowley, J. (2014). Analysis of Unintentional Insider Threats Deriving from Social Engineering Exploits. 2014 IEEE Security and Privacy Workshops.",
+   "doi": "10.1109/spw.2014.39",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "kirlappos2014": {
+   "cite": "Kirlappos, I., Parkin, S., & Sasse, M. A. (2014). Learning from \"Shadow Security:\" Why Understanding Non-Compliant Behaviors Provides the Basis for Effective Security. Proceedings 2014 Workshop on Usable Security.",
+   "doi": "10.14722/usec.2014.23007",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "daveiga2017": {
+   "cite": "Da Veiga, A., & Martins, N. (2017). Defining and identifying dominant information security cultures and subcultures. Computers & Security, 70.",
+   "doi": "10.1016/j.cose.2017.05.002",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "workman2008": {
+   "cite": "Workman, M., Bommer, W. H., & Straub, D. (2008). Security lapses and the omission of information security measures: A threat control model and empirical test. Computers in Human Behavior, 24(6).",
+   "doi": "10.1016/j.chb.2008.04.005",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "padayachee2012": {
+   "cite": "Padayachee, K. (2012). Taxonomy of compliant information security behavior. Computers & Security, 31(5).",
+   "doi": "10.1016/j.cose.2012.04.004",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "crossler2013": {
+   "cite": "Crossler, R. E., Johnston, A. C., Lowry, P. B., Hu, Q., Warkentin, M., & Baskerville, R. (2013). Future directions for behavioral information security research. Computers & Security, 32.",
+   "doi": "10.1016/j.cose.2012.09.010",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "vaniea2014": {
+   "cite": "Vaniea, K. E., Rader, E., & Wash, R. (2014). Betrayed by updates: how negative experiences affect future security. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems.",
+   "doi": "10.1145/2556288.2557275",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "fagan2015": {
+   "cite": "Fagan, M., Khan, M. M. H., & Buck, R. (2015). A study of users' experiences and beliefs about software update messages. Computers in Human Behavior, 51.",
+   "doi": "10.1016/j.chb.2015.04.075",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "mathur2016": {
+   "cite": "Mathur, A., Engel, J., Sobti, S., Chang, V., & Chetty, M. (2016). \"They keep coming back like zombies\": Improving software updating interfaces. SOUPS 2016.",
+   "url": "https://www.usenix.org/conference/soups2016/technical-sessions/presentation/mathur",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "silic2014": {
+   "cite": "Silic, M., & Back, A. (2014). Shadow IT - A view from behind the curtain. Computers & Security, 45.",
+   "doi": "10.1016/j.cose.2014.06.007",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "maitlo2019": {
+   "cite": "Maitlo, A., Ameen, N., Peikari, H. R., & Shah, M. (2019). Preventing identity theft: Identifying major barriers to knowledge-sharing in online retail organisations. Information Technology & People, 32(5).",
+   "doi": "10.1108/itp-05-2018-0255",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "ahmad2014": {
+   "cite": "Ahmad, A., Maynard, S. B., & Park, S. (2014). Information security strategies: towards an organizational multi-strategy perspective. Journal of Intelligent Manufacturing, 25(2).",
+   "doi": "10.1007/s10845-012-0683-0",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "shedden2016": {
+   "cite": "Shedden, P., Ahmad, A., Smith, W., Tscherning, H., & Scheepers, R. (2016). Asset Identification in Information Security Risk Assessment: A Business Practice Approach. Communications of the Association for Information Systems, 39.",
+   "doi": "10.17705/1cais.03915",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "kraemer2007": {
+   "cite": "Kraemer, S., & Carayon, P. (2007). Human errors and violations in computer and information security: The viewpoint of network administrators and security specialists. Applied Ergonomics, 38(2).",
+   "doi": "10.1016/j.apergo.2006.03.010",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "zhang2009": {
+   "cite": "Zhang, J., Reithel, B. J., & Li, H. (2009). Impact of perceived technical protection on security behaviors. Information Management & Computer Security, 17(4).",
+   "doi": "10.1108/09685220910993980",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "edmondson1999": {
+   "cite": "Edmondson, A. (1999). Psychological Safety and Learning Behavior in Work Teams. Administrative Science Quarterly, 44(2).",
+   "doi": "10.2307/2666999",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "ashenden2016": {
+   "cite": "Ashenden, D., & Lawrence, D. (2016). Security Dialogues: Building Better Relationships between Security and Business. IEEE Security & Privacy, 14(3).",
+   "doi": "10.1109/msp.2016.57",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "dupuis2021": {
+   "cite": "Dupuis, M., & Renaud, K. (2021). Scoping the ethical principles of cybersecurity fear appeals. Ethics and Information Technology, 23(3).",
+   "doi": "10.1007/s10676-020-09560-0",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "renaud2017": {
+   "cite": "Renaud, K., & Flowerday, S. (2017). Contemplating human-centred security & privacy research: Suggesting future directions. Journal of Information Security and Applications, 34.",
+   "doi": "10.1016/j.jisa.2017.05.006",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "johnston2015": {
+   "cite": "Johnston, A. C., Warkentin, M., & Siponen, M. (2015). An Enhanced Fear Appeal Rhetorical Framework: Leveraging Threats to the Human Asset Through Sanctioning RhetoriC1. MIS Quarterly, 39(1).",
+   "doi": "10.25300/misq/2015/39.1.06",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "das2014b": {
+   "cite": "Das, S., Kim, T. H. J., Dabbish, L. A., & Hong, J. I. (2014). The effect of social influence on security sensitivity. SOUPS 2014.",
+   "url": "https://www.usenix.org/conference/soups2014/proceedings/presentation/das",
+   "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
   }
  }
 }

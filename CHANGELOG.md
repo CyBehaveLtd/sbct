@@ -2,6 +2,37 @@
 
 Every release of Secure Behaviour Change Techniques (SBCT) is listed here, newest first. Each entry names the techniques added, reworded or deprecated, by id. Versions follow the rules in the [README](README.md#versions).
 
+## [1.1.0] - 2026-12-28
+
+Adds the Secure Behaviours (SB) catalogue: the security behaviours that the techniques are meant to change, with a place for ranked, evidenced links from each behaviour to the techniques that suit it. Release date to be set when it is tagged.
+
+### Added
+
+- `data/secure-behaviours.json`: 39 secure behaviours in 6 domains, `SB:0101` to `SB:0608`, each with its actor, decision moment, who designs the moment, target, frequency, primary COM-B driver, contagion, whether a colleague can see it, threats (MITRE ATT&CK Enterprise v20 ids, where one clearly fits), measures and references. Each keeps its CyBehave Heroes id as `legacy_id`.
+  - SBD:01 Authentication and access: `SB:0101` to `SB:0107`
+  - SBD:02 Phishing and social engineering: `SB:0201` to `SB:0205`
+  - SBD:03 Data handling: `SB:0301` to `SB:0308`
+  - SBD:04 Device and endpoint: `SB:0401` to `SB:0406`
+  - SBD:05 Incident awareness and reporting: `SB:0501` to `SB:0505`
+  - SBD:06 Team and security culture: `SB:0601` to `SB:0608`
+- `data/secure-behaviour.schema.json`: the JSON Schema for one behaviour record and its technique links.
+- In the ontology: the classes `SBCO:BehaviourDomain` and `SBCO:TechniqueSuitability`, the relations `SBCO:inDomain` and `SBCO:suitsBehaviour`, and the vocabularies `actor`, `frequency`, `contagion`, `measure_type`, `fit` and `behaviour_status`.
+- 37 references used by the behaviours, in the one shared references list. Each was checked against Crossref or the publisher's page.
+- The behaviour checks in `composer check`, and the two new files in `SHA256SUMS`.
+
+### Changed
+
+- Every technique's `status` is `published`. The `technique_status` vocabulary and the schema enum are now `published` and `deprecated`.
+- `meta.status`, `meta.ai_assistance` and the cautions of five brace extension techniques are reworded.
+
+### Reworded
+
+- None.
+
+### Deprecated
+
+- None.
+
 ## [1.0.0] - 2026-12-28
 
 First public release of the catalogue and of the Secure Behaviour Change Ontology (SBCO).

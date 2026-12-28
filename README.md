@@ -25,6 +25,8 @@ The selection route is: specify the behaviour, ask who designs the moment, diagn
 | `data/sbct-techniques.json` | The catalogue: meta, groups, techniques and references. The source of truth |
 | `data/sbco-ontology.json` | The ontology: 22 classes, 24 relations and the controlled vocabularies, with their definitions |
 | `data/sbct-technique.schema.json` | JSON Schema (draft 2020-12) for one technique record |
+| `data/secure-behaviours.json` | The Secure Behaviours catalogue: meta, domains and behaviours, each with its ranked links to the techniques that suit it |
+| `data/secure-behaviour.schema.json` | JSON Schema (draft 2020-12) for one behaviour record |
 | `dist/sbct-techniques.csv` | A flat copy of the catalogue, for people. Generated, never edited by hand |
 | `dist/SHA256SUMS` | Checksums of the three JSON files and the CSV. Generated |
 | `src/` | A small PHP helper, so projects never hard-code a path |

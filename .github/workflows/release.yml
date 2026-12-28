@@ -57,13 +57,13 @@ jobs:
           composer build
           git diff --exit-code -- dist/
 
-      - name: Collect the five assets
+      - name: Collect the seven assets
         run: |
           mkdir release
-          cp data/sbct-techniques.json data/sbco-ontology.json data/sbct-technique.schema.json release/
+          cp data/sbct-techniques.json data/sbco-ontology.json data/sbct-technique.schema.json data/secure-behaviours.json data/secure-behaviour.schema.json release/
           cp dist/sbct-techniques.csv dist/SHA256SUMS release/
           (cd release && sha256sum --check --strict SHA256SUMS)
-          test "$(ls release | wc -l)" -eq 5
+          test "$(ls release | wc -l)" -eq 7
           php tools/changelog-section.php "$VERSION" > release-notes.md
           ls -l release release-notes.md
 

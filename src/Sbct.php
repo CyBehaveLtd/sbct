@@ -32,6 +32,18 @@ final class Sbct
         return self::root() . '/data/sbct-technique.schema.json';
     }
 
+    /** The Secure Behaviours catalogue: meta, domains and behaviours, with their technique links. */
+    public static function behavioursPath(): string
+    {
+        return self::root() . '/data/secure-behaviours.json';
+    }
+
+    /** JSON Schema (draft 2020-12) for one secure behaviour record. */
+    public static function behaviourSchemaPath(): string
+    {
+        return self::root() . '/data/secure-behaviour.schema.json';
+    }
+
     /** A flat copy of the catalogue, generated from it, for people. */
     public static function csvPath(): string
     {
@@ -57,6 +69,16 @@ final class Sbct
     public static function catalogue(): array
     {
         return self::load(self::cataloguePath());
+    }
+
+    /**
+     * The decoded Secure Behaviours catalogue.
+     *
+     * @return array<string, mixed>
+     */
+    public static function behaviours(): array
+    {
+        return self::load(self::behavioursPath());
     }
 
     /**

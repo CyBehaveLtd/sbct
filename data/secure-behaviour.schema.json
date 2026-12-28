@@ -1,0 +1,244 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "SB secure behaviour record",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "legacy_id",
+  "label",
+  "definition",
+  "domain",
+  "actor",
+  "decision_moment",
+  "moment_designer",
+  "target",
+  "frequency",
+  "primary_driver",
+  "contagion",
+  "peer_observable",
+  "threats",
+  "measures",
+  "references",
+  "techniques",
+  "status"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^SB:[0-9]{4}$"
+  },
+  "legacy_id": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^CYB-BHV-[0-9]{3}$"
+  },
+  "label": {
+   "type": "string",
+   "minLength": 3
+  },
+  "definition": {
+   "type": "string",
+   "minLength": 10
+  },
+  "domain": {
+   "type": "string",
+   "pattern": "^SBD:[0-9]{2}$"
+  },
+  "actor": {
+   "enum": [
+    "everyone",
+    "line_manager",
+    "security_champion",
+    "finance_approver",
+    "it_administrator",
+    "service_desk"
+   ]
+  },
+  "decision_moment": {
+   "type": "string",
+   "minLength": 10
+  },
+  "moment_designer": {
+   "enum": [
+    "organisation",
+    "ambient",
+    "adversary"
+   ]
+  },
+  "target": {
+   "type": "string",
+   "minLength": 3
+  },
+  "frequency": {
+   "enum": [
+    "continuous",
+    "triggered"
+   ]
+  },
+  "primary_driver": {
+   "enum": [
+    "Psychological capability",
+    "Physical capability",
+    "Physical opportunity",
+    "Social opportunity",
+    "Reflective motivation",
+    "Automatic motivation"
+   ]
+  },
+  "contagion": {
+   "enum": [
+    "simple",
+    "complex"
+   ]
+  },
+  "peer_observable": {
+   "type": "boolean"
+  },
+  "threats": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "label"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^T[0-9]{4}(\\.[0-9]{3})?$"
+     },
+     "label": {
+      "type": "string",
+      "minLength": 3
+     }
+    }
+   }
+  },
+  "measures": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "label",
+     "type"
+    ],
+    "properties": {
+     "label": {
+      "type": "string",
+      "minLength": 3
+     },
+     "type": {
+      "enum": [
+       "telemetry",
+       "records",
+       "audit",
+       "observation",
+       "self_report"
+      ]
+     },
+     "notes": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "references": {
+   "type": "array",
+   "minItems": 2,
+   "items": {
+    "type": "string"
+   }
+  },
+  "techniques": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "technique",
+     "rank",
+     "driver",
+     "fit",
+     "rationale",
+     "link_evidence"
+    ],
+    "properties": {
+     "technique": {
+      "type": "string",
+      "pattern": "^SBCT:[0-9]{4}$"
+     },
+     "rank": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "driver": {
+      "enum": [
+       "Psychological capability",
+       "Physical capability",
+       "Physical opportunity",
+       "Social opportunity",
+       "Reflective motivation",
+       "Automatic motivation"
+      ]
+     },
+     "fit": {
+      "enum": [
+       "primary",
+       "supporting",
+       "caution"
+      ]
+     },
+     "rationale": {
+      "type": "string",
+      "minLength": 10
+     },
+     "link_evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "status",
+       "references"
+      ],
+      "properties": {
+       "status": {
+        "enum": [
+         "field",
+         "field_negative",
+         "field_abstract",
+         "online",
+         "component",
+         "proposed",
+         "not_assessed"
+        ]
+       },
+       "references": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "note": {
+        "type": [
+         "string",
+         "null"
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "status": {
+   "enum": [
+    "published",
+    "deprecated"
+   ]
+  }
+ }
+}

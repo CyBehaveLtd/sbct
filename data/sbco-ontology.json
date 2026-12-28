@@ -180,6 +180,20 @@
    "definition": "One of the six stages of CyBehave's SHIELD method.",
    "anchor": null,
    "anchor_relation": null
+  },
+  {
+   "id": "SBCO:BehaviourDomain",
+   "label": "Behaviour domain",
+   "definition": "A set of secure behaviours about the same area of work. Used for navigation, not inference.",
+   "anchor": null,
+   "anchor_relation": null
+  },
+  {
+   "id": "SBCO:TechniqueSuitability",
+   "label": "Technique suitability",
+   "definition": "A record that one technique suits one target behaviour, with its rank, the barrier it addresses for that behaviour, how well it fits, why, and the evidence for the pairing.",
+   "anchor": null,
+   "anchor_relation": null
   }
  ],
  "relations": [
@@ -349,6 +363,20 @@
    "label": "packages",
    "domain": "SBCO:Playbook",
    "range": "SBCO:Intervention",
+   "anchor": null
+  },
+  {
+   "id": "SBCO:inDomain",
+   "label": "in domain",
+   "domain": "SBCO:TargetBehaviour",
+   "range": "SBCO:BehaviourDomain",
+   "anchor": null
+  },
+  {
+   "id": "SBCO:suitsBehaviour",
+   "label": "suits behaviour",
+   "domain": "SBCO:Technique",
+   "range": "SBCO:TargetBehaviour",
    "anchor": null
   }
  ],
@@ -634,6 +662,110 @@
    }
   ],
   "technique_status": [
+   "published",
+   "deprecated"
+  ],
+  "actor": [
+   {
+    "id": "everyone",
+    "label": "Everyone",
+    "definition": "Every person with a work account or access to the organisation's information, staff and contractors alike."
+   },
+   {
+    "id": "line_manager",
+    "label": "Line managers",
+    "definition": "People who manage others and approve their access, time or work."
+   },
+   {
+    "id": "security_champion",
+    "label": "Security Champions",
+    "definition": "Members of the Security Champions network, acting in that role."
+   },
+   {
+    "id": "finance_approver",
+    "label": "Finance approvers",
+    "definition": "People who set up, change or approve payments and supplier bank details."
+   },
+   {
+    "id": "it_administrator",
+    "label": "IT administrators",
+    "definition": "People with administrative rights over systems, accounts or devices."
+   },
+   {
+    "id": "service_desk",
+    "label": "Service desk",
+    "definition": "People who reset passwords, enrol devices or grant access on request."
+   }
+  ],
+  "frequency": [
+   {
+    "id": "continuous",
+    "label": "Continuous",
+    "definition": "A standing practice, kept up all the time."
+   },
+   {
+    "id": "triggered",
+    "label": "Triggered",
+    "definition": "Done when a specific event happens, such as a message, a request or a loss."
+   }
+  ],
+  "contagion": [
+   {
+    "id": "simple",
+    "label": "Simple",
+    "definition": "Spreads from one contact: seeing one other person do it is enough to try it, because it is private and low cost."
+   },
+   {
+    "id": "complex",
+    "label": "Complex",
+    "definition": "Spreads only with reinforcement from several contacts, because it is visible, costly or socially risky."
+   }
+  ],
+  "measure_type": [
+   {
+    "id": "telemetry",
+    "label": "System telemetry",
+    "definition": "Logged automatically by a system, such as an identity provider, an endpoint or a mail gateway."
+   },
+   {
+    "id": "records",
+    "label": "Records",
+    "definition": "Kept by a process, such as tickets, training records or an asset register."
+   },
+   {
+    "id": "audit",
+    "label": "Audit or review",
+    "definition": "Found by a periodic check, review or walk-through."
+   },
+   {
+    "id": "observation",
+    "label": "Observation",
+    "definition": "Seen by a colleague or an observer."
+   },
+   {
+    "id": "self_report",
+    "label": "Self-report",
+    "definition": "Reported by the person, in a survey or a pulse question."
+   }
+  ],
+  "fit": [
+   {
+    "id": "primary",
+    "label": "Primary",
+    "definition": "Works on the behaviour's main barrier at its decision moment. The first choice."
+   },
+   {
+    "id": "supporting",
+    "label": "Supporting",
+    "definition": "Helps alongside a primary technique, for example by working on a secondary barrier."
+   },
+   {
+    "id": "caution",
+    "label": "Use with care",
+    "definition": "Can help this behaviour but has a known risk here. Read its cautions before using it."
+   }
+  ],
+  "behaviour_status": [
    "published",
    "deprecated"
   ]
