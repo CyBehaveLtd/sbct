@@ -4,7 +4,7 @@
 
 Secure Behaviour Change Techniques (SBCT) is a catalogue of 131 techniques for changing security behaviour, in 17 groups, built on the Secure Behaviour Change Ontology (SBCO). Alongside it, the Secure Behaviours (SB) catalogue holds 39 security behaviours in 6 domains, each linked to the techniques that suit it, ranked and with the evidence for each link. Both are published by CyBehave Ltd. This repository is the only place the catalogue is edited.
 
-More about SBCT, and how to use it: https://cybehave.com/sbct
+More about SBCT, and how to use it: https://cybehave.com/sbo
 
 ## Why security needs its own
 
@@ -127,7 +127,7 @@ The data and the documents are licensed under the [Creative Commons Attribution 
 
 Wherever you use or share technique content, including in an export, a report or an API response, include this credit:
 
-> Secure Behaviour Change Techniques (SBCT) v1.0, (c) 2026 CyBehave Ltd, https://cybehave.com/sbct, licensed under CC BY 4.0.
+> Secure Behaviour Change Techniques (SBCT) v1.1, (c) 2026 CyBehave Ltd, https://cybehave.com/sbo, licensed under CC BY 4.0.
 
 Say if you changed it. To cite SBCT, use [CITATION.cff](CITATION.cff) or the "Cite this repository" button on GitHub.
 

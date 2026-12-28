@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Secure Behaviours (SB): a catalogue of secure behaviours for Secure Behaviour Change Techniques (SBCT)",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "date": "2026-12-28",
   "status": "Published. A living catalogue: behaviours and their technique links are reviewed and evaluated continually, and improvements are released as new versions.",
   "repository": "https://github.com/CyBehaveLtd/sbct",
@@ -10,8 +10,8 @@
   "licence": "CC BY 4.0",
   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
   "copyright": "(c) 2026 CyBehave Ltd",
-  "cite_as": "Wood, A. (2026). Secure Behaviour Change Techniques (SBCT), version 1.1. CyBehave Ltd. https://cybehave.com/sbct. https://github.com/CyBehaveLtd/sbct",
-  "attribution_required": "Any use must credit: Secure Behaviour Change Techniques (SBCT) v1.1, (c) 2026 CyBehave Ltd, https://cybehave.com/sbct, licensed under CC BY 4.0. Say if you changed it.",
+  "cite_as": "Wood, A. (2026). Secure Behaviour Change Techniques (SBCT), version 1.1. CyBehave Ltd. https://cybehave.com/sbo. https://github.com/CyBehaveLtd/sbct",
+  "attribution_required": "Any use must credit: Secure Behaviour Change Techniques (SBCT) v1.1, (c) 2026 CyBehave Ltd, https://cybehave.com/sbo, licensed under CC BY 4.0. Say if you changed it.",
   "source_versions": {
    "attack": "MITRE ATT&CK Enterprise v20, as served on https://attack.mitre.org on 2026-12-28",
    "heroes_catalogue": "CyBehave Heroes behaviour catalogue CYB-BHV-001 to CYB-BHV-039, as on 2026-12-28"

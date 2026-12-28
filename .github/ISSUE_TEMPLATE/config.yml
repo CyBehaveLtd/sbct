@@ -4,5 +4,5 @@ contact_links:
     url: https://github.com/CyBehaveLtd/sbct/security/advisories/new
     about: For a problem with a release, a workflow or the PHP helper. Not for corrections to techniques.
   - name: About SBCT
-    url: https://cybehave.com/sbct
+    url: https://cybehave.com/sbo
     about: What SBCT is and how to use it.
