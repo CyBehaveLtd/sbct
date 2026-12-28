@@ -13,7 +13,7 @@ Most behaviour change science was built for health, where nobody is trying to ma
 SBCT keeps the published science and adds what security needs:
 
 - **Who designs the moment.** Each technique says which moment it suits: one the **organisation** designs (it owns the default, the layout or the number of steps), an **ambient** one (nobody hostile designs it and there is time to think) or one an **adversary** designs.
-- **A third class of intervention.** Alongside **nudge** (change the environment so the secure choice is the easy one) and **boost** (build the person's own competence), SBCT proposes **brace**: a rule decided in advance, held by a team and rehearsed, for the moment an attacker designs. Brace is a proposal under trial, not a proven method. Its techniques carry the evidence status `proposed`.
+- **A third class of intervention.** Alongside **nudge** (change the environment so the secure choice is the easy one) and **boost** (build the person's own competence), SBCT proposes **brace**: a rule decided in advance, held by a team and rehearsed, for the moment an attacker designs.
 - **Cautions.** Where a technique is known to backfire in security, it says so.
 
 The selection route is: specify the behaviour, ask who designs the moment, diagnose the barrier with COM-B, match the barrier to techniques, screen with APEASE and the cautions, then predict and pilot. The classes work together: nudge sets the defaults, boost builds the baseline, brace handles the contact.
@@ -136,7 +136,3 @@ SBCT maps to, and extends, the Behaviour Change Technique Ontology and the Behav
 ## Raise an issue
 
 Corrections and challenges are welcome. Use the [Correction or challenge](https://github.com/CyBehaveLtd/sbct/issues/new/choose) form, and give the technique id, what is wrong and your evidence. Pull requests that change the data are not accepted for now: [CONTRIBUTING.md](CONTRIBUTING.md) explains why. To report a security problem privately, see [SECURITY.md](SECURITY.md).
-
-## Status
-
-Version 1.0.0 is the first public release. It was drafted with AI assistance and has not yet been validated: every technique has the status `draft`. Security evidence has been assessed for 21 of the 131 techniques. Of those, 8 have been checked against a security study (for 2, the study found no benefit from the common form of the technique), 1 has support from outside security for one of its components, and the 12 brace techniques are rated `proposed`. The other 110 are marked "not yet assessed": they are established in health and other fields, and their transfer to security is assumed, not shown. Challenges are welcome and will shape the next releases.
