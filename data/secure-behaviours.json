@@ -142,7 +142,56 @@
     "florencio2007",
     "pearman2017"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:1001",
+     "rank": 1,
+     "driver": "Physical capability",
+     "fit": "primary",
+     "rationale": "Practising saving and retrieving a generated password until it is routine builds the skill the habit depends on.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0905",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Issuing the approved password manager makes a unique, stored password possible in the first place.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0601",
+     "rank": 3,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Someone on hand at setup removes the first-use problems that make people give up and reuse a password.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0803",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Browser and sign-in integration makes saving a generated password easier than typing a remembered one.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -176,7 +225,68 @@
     "das2014b",
     "colnago2018"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0801",
+     "rank": 1,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Enrolling accounts in multi-factor sign-in by default means it is on unless someone actively turns it off.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0803",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "A short enrolment with a familiar method, such as an app push, removes the effort that delays it.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0807",
+     "rank": 3,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Completing enrolment in a step people already take, such as collecting a laptop, means no separate task to forget.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0601",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Hands-on help at enrolment fixes device and app problems on the spot.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0701",
+     "rank": 5,
+     "driver": "Physical opportunity",
+     "fit": "caution",
+     "rationale": "A prompt at sign-in can catch accounts the default missed, but a prompt shown at every sign-in is soon ignored.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -212,7 +322,56 @@
     "furnell2018",
     "egelman2015"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:1003",
+     "rank": 1,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "Tying the lock to standing up from the desk turns it into an automatic habit rather than a decision.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0103",
+     "rank": 2,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "An if-then plan, such as \"if I stand up, I press the lock keys\", gives the habit a fixed trigger.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0703",
+     "rank": 3,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "A small visible cue at the desk reminds people while the habit is forming.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0801",
+     "rank": 4,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "A short automatic lock is the backstop for the times the habit fails.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -250,7 +409,56 @@
     "herath2009",
     "adams1999"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0401",
+     "rank": 1,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Explaining that a shared sign-in breaks the audit trail and exposes colleagues' and customers' data gives a reason to refuse, even under time pressure.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0910",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Sharing usually meets a real need for access, so a fast legitimate route to that access removes the reason to share.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0303",
+     "rank": 3,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "A rule of thumb, \"never share, send them to the service desk\", is easy to recall under pressure.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1201",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "caution",
+     "rationale": "Stating the consequences can deter sharing, but heavy emphasis pushes it out of sight. Read its cautions first.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -283,7 +491,80 @@
     "posey2015",
     "wall2017"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0304",
+     "rank": 1,
+     "driver": "Psychological capability",
+     "fit": "primary",
+     "rationale": "People report sooner when they recognise the signs, such as a reset they did not ask for or an unexpected sign-in alert.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1602",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "A one-step way to report a possible compromise removes the effort of finding out where to go.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1601",
+     "rank": 3,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "A promise of no blame for reporting your own exposure counters the fear that delays it.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0307",
+     "rank": 4,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Correcting the belief that a compromise only matters if money moves shows why a suspicion is worth reporting.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1604",
+     "rank": 5,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "A plan agreed in advance, \"if I entered my password somewhere I am unsure of, I change it and report\", cuts the delay after a suspected exposure.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1103",
+     "rank": 6,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Thanking a report that turns out to be harmless as warmly as a real one removes the fear of raising a false alarm.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -317,7 +598,87 @@
     "vishwanath2011",
     "kirlappos2012"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0905",
+     "rank": 1,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Installing the report button in every mail client, on desktop and phone, gives people the tool to report in place.",
+     "link_evidence": {
+      "status": "field",
+      "references": [
+       "lain2022"
+      ],
+      "note": "A large organisational field study of phishing found this helped. Checked as reported for the technique, not re-read for this pairing."
+     }
+    },
+    {
+     "technique": "SBCT:1602",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Making the report itself one step, with no forwarding or form, keeps it quick when the message is in front of them.",
+     "link_evidence": {
+      "status": "field",
+      "references": [
+       "lain2022"
+      ],
+      "note": "A large organisational field study of phishing found this helped. Checked as reported for the technique, not re-read for this pairing."
+     }
+    },
+    {
+     "technique": "SBCT:0304",
+     "rank": 3,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Knowing the usual signs of a phishing email helps people notice what to report.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1103",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Thanking a report that turns out to be harmless as warmly as a real one removes the fear of raising a false alarm.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0203",
+     "rank": 5,
+     "driver": "Automatic motivation",
+     "fit": "caution",
+     "rationale": "A quick thank-you after each report rewards it, but reporting can dip when acknowledgements stop. Read its cautions first.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1002",
+     "rank": 6,
+     "driver": "Psychological capability",
+     "fit": "caution",
+     "rationale": "Simulated phishing with feedback is common, but large field studies found little or no benefit. Never use it as the main technique.",
+     "link_evidence": {
+      "status": "field_negative",
+      "references": [
+       "lain2022",
+       "ho2025"
+      ],
+      "note": "Large field studies found embedded phishing training gave no benefit, or harm. Use only with feedback that people value, and never as the main technique."
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -354,7 +715,68 @@
     "ferreira2015",
     "williams2018"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:1501",
+     "rank": 1,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Deciding in advance that every unexpected payment or access request is verified first takes the choice out of the pressured moment.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1503",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Verifying through a contact the person already holds, never one in the request, defeats the attacker who controls the message.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1504",
+     "rank": 3,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "A rule with no exception for seniority or urgency leaves the attacker no exception to argue for.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1508",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Protecting anyone who invokes the check, even when the request was real, makes people willing to delay a senior colleague.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:0903",
+     "rank": 5,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "A second person checking payment and bank detail changes catches what one person under pressure misses.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -391,7 +813,73 @@
     "ferreira2015",
     "vishwanath2011"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:1501",
+     "rank": 1,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "A rule decided in advance, \"urgent and unexpected means I check first\", replaces judgement in a moment built to remove clear thought.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1403",
+     "rank": 2,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "Teaching people to treat their own sense of urgency or fear as the signal to stop turns the attacker's lever into the cue.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1506",
+     "rank": 3,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "Rehearsing realistic pretexts lets people feel the pressure safely and practise pausing.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:0702",
+     "rank": 4,
+     "driver": "Automatic motivation",
+     "fit": "caution",
+     "rationale": "On email, a warning on outside messages can add a moment of doubt. It cannot be relied on, because attackers copy banners.",
+     "link_evidence": {
+      "status": "field",
+      "references": [
+       "lain2022"
+      ],
+      "note": "A large organisational field study of phishing found this helped. Checked as reported for the technique, not re-read for this pairing."
+     }
+    },
+    {
+     "technique": "SBCT:1002",
+     "rank": 5,
+     "driver": "Automatic motivation",
+     "fit": "caution",
+     "rationale": "Simulations can rehearse the pause, but large field studies found little or no benefit from typical phishing training.",
+     "link_evidence": {
+      "status": "field_negative",
+      "references": [
+       "lain2022",
+       "ho2025"
+      ],
+      "note": "Large field studies found embedded phishing training gave no benefit, or harm. Use only with feedback that people value, and never as the main technique."
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -423,7 +911,56 @@
     "greitzer2014",
     "kirlappos2014"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:1505",
+     "rank": 1,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "A rule the whole team holds, \"everyone here is escorted\", makes a challenge an act of the team, not a personal accusation.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1507",
+     "rank": 2,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "A short courteous script, such as \"can I help you find who you are meeting?\", makes the challenge easy to say.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1509",
+     "rank": 3,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "Standing permission to stop anyone without a badge, whoever they seem to be, reduces the fear of getting it wrong.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:0507",
+     "rank": 4,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "Agreeing as a team that challenging visitors is normal makes it expected rather than rude.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -451,7 +988,56 @@
     "bulgurcu2010",
     "daveiga2017"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0906",
+     "rank": 1,
+     "driver": "Psychological capability",
+     "fit": "primary",
+     "rationale": "A short guide in the save dialog showing which label fits which content removes the guesswork.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0809",
+     "rank": 2,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Marking the label that fits what the document contains as recommended teaches the right choice where it is made.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1401",
+     "rank": 3,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Few, clearly named labels make the choice quick and accurate.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0801",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "caution",
+     "rationale": "A default stops documents going unlabelled, but can replace judgement. Review what stays at the default.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -483,7 +1069,56 @@
     "kirlappos2014",
     "beautement2008"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0803",
+     "rank": 1,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "If the approved channel is the quickest way to share, people use it without being told.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0910",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Unapproved channels usually meet a need the approved ones do not, such as large files or external partners, so meeting it removes the workaround.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0909",
+     "rank": 3,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Blocking an unapproved channel while pointing to the approved one keeps work moving.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0409",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Explaining why the approved channel matters makes the rule feel worth following.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -511,7 +1146,56 @@
     "workman2008",
     "herath2009"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0909",
+     "rank": 1,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Blocking copies to unencrypted media and offering encryption in the same place makes the secure route the only one that works.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1001",
+     "rank": 2,
+     "driver": "Physical capability",
+     "fit": "supporting",
+     "rationale": "Practising the encryption step with the real tool until it is routine builds the skill for the cases the block does not cover.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0801",
+     "rank": 3,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Encrypting removable media by default means the person does not have to remember to.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0905",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Supplying encrypted drives makes the secure option the one already in hand.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -539,7 +1223,56 @@
     "padayachee2012",
     "crossler2013"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:1003",
+     "rank": 1,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "Making confidential disposal part of the routine for any printed sensitive document makes it automatic.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0805",
+     "rank": 2,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "Confidential bins placed by printers and desks, and clearly marked, make the secure option the obvious one.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0803",
+     "rank": 3,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Bins close at hand remove the walk that tempts people to use the general bin.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0703",
+     "rank": 4,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "A cue at the printer reminds people where sensitive printouts go.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -573,7 +1306,56 @@
     "fagan2015",
     "mathur2016"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0801",
+     "rank": 1,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Installing updates automatically, with a restart window people can schedule, removes most of the decision.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0409",
+     "rank": 2,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Saying what each update fixes makes delay feel like the risk it is.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0708",
+     "rank": 3,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "A prompt to restart now, at a natural break, counters endless postponing.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0808",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Letting people book the restart now, for a time that suits them, means it happens without a later decision.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -605,7 +1387,56 @@
     "kirlappos2014",
     "silic2014"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0507",
+     "rank": 1,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "Teams that agree which tools they use make the approved ones the norm and unapproved ones the odd choice.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0910",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "People reach for unapproved tools to meet a real need, so an approved tool for that need removes the reason.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0803",
+     "rank": 3,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "A quick route to request a new tool keeps people from adopting one quietly.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0602",
+     "rank": 4,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "A named person to ask about a tool makes checking easier than guessing.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -638,7 +1469,56 @@
     "posey2015",
     "maitlo2019"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0801",
+     "rank": 1,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "An always-on VPN, or access that only works through it, means the secure connection is the default.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0803",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "A VPN that connects in one step removes the effort that tempts people to skip it.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0601",
+     "rank": 3,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Help with first setup on home and travel networks prevents early failures that lead to workarounds.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0409",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Explaining the risk of open networks makes the VPN feel worth using.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -670,7 +1550,56 @@
     "furnell2018",
     "egelman2015"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:1003",
+     "rank": 1,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "Making \"laptop goes where I go\" the routine in public spaces makes it automatic.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0103",
+     "rank": 2,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "An if-then plan, such as \"if I leave the table, the laptop comes too or goes in the bag\", fixes the trigger.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1006",
+     "rank": 3,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "Travel breaks routines, so re-anchoring the habit after disruption keeps it going.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0403",
+     "rank": 4,
+     "driver": "Automatic motivation",
+     "fit": "caution",
+     "rationale": "Vivid accounts of device theft can raise attention, but fear-heavy framing backfires. Read its cautions first.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -698,7 +1627,68 @@
     "ahmad2014",
     "shedden2016"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0304",
+     "rank": 1,
+     "driver": "Psychological capability",
+     "fit": "primary",
+     "rationale": "People report what they recognise, so knowing the signs of an incident is the first step.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1602",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "One clear way to report, from anywhere, removes the delay of finding out where to go.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1601",
+     "rank": 3,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "A promise that reporting is never blamed removes the fear of being wrong.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0301",
+     "rank": 4,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Showing exactly what to include in a report makes it quick and useful.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1103",
+     "rank": 5,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Thanking a report that turns out to be harmless as warmly as a real one removes the fear of raising a false alarm.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -730,7 +1720,68 @@
     "kraemer2007",
     "zhang2009"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:1606",
+     "rank": 1,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "A private, constructive conversation after someone raises a near miss shows it was the right thing to do.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1601",
+     "rank": 2,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "People raise a near miss only when they trust it will not be held against them.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1605",
+     "rank": 3,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Treating error as normal makes a near miss something to learn from, not hide.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1603",
+     "rank": 4,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "Circulating anonymised accounts of near misses that were caught shows the organisation wants to hear about them.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1602",
+     "rank": 5,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "A one-step channel makes raising a small near miss worth the effort.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -762,7 +1813,56 @@
     "beautement2008",
     "kirlappos2014"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0602",
+     "rank": 1,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "A named person to ask when a rule blocks work gives people a route other than a workaround.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1107",
+     "rank": 2,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "If asking for help costs time or looks bad, people work around rules, so removing that penalty matters.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0908",
+     "rank": 3,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Removing controls that block work without adding security reduces the need to ask at all.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0909",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "A control that offers a way forward when it blocks keeps work moving without a workaround.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -790,7 +1890,56 @@
     "edmondson1999",
     "ashenden2016"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0507",
+     "rank": 1,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "A team agreement that lessons are shared, with a regular slot to do it, makes sharing expected.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1101",
+     "rank": 2,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "Thanking people who share a lesson rewards the sharing itself.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1603",
+     "rank": 3,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "Circulating anonymised accounts of attacks that were caught gives the team a model of what sharing looks like.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1601",
+     "rank": 4,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "Sharing a lesson from your own slip happens only where it will not lead to blame.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -818,7 +1967,56 @@
     "das2014b",
     "dupuis2021"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:1706",
+     "rank": 1,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "A personal invitation from a colleague is a stronger social pull than a broadcast message.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1701",
+     "rank": 2,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "Starting with trusted, well-connected people lets invitations spread through the network.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0503",
+     "rank": 3,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "Champions who visibly take part show colleagues it is worth their time.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1101",
+     "rank": 4,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "Recognising those who bring others in rewards the inviting itself.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -851,7 +2049,56 @@
     "ashenden2016",
     "renaud2017"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0504",
+     "rank": 1,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Leaders who speak up about unsafe practice, and welcome it when others do, show it is safe.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1306",
+     "rank": 2,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Reframing speaking up as looking after colleagues, not reporting on them, reduces its social cost.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0507",
+     "rank": 3,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "A team agreement that raising concerns is expected turns it into the norm.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1304",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Building confidence to raise a concern constructively helps people who know what is wrong but hesitate.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -879,7 +2126,56 @@
     "das2014b",
     "johnston2015"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0603",
+     "rank": 1,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "Pairing each new starter with a buddy gives a natural moment to pass on the team's security practices.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0302",
+     "rank": 2,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "Showing the practices as they happen teaches more than a document does.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0503",
+     "rank": 3,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "Champions who model the practices give new starters an example to follow.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1703",
+     "rank": 4,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "A short briefing pack gives the buddy the points to cover.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -911,7 +2207,56 @@
     "das2014b",
     "bulgurcu2010"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0503",
+     "rank": 1,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "Seeing respected colleagues take part makes taking part the thing people here do.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0907",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Time set aside for activities removes a common reason people miss them.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0504",
+     "rank": 3,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "Leaders who attend signal that the activities matter.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1706",
+     "rank": 4,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "A personal invitation from a peer adds a social reason to attend.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -943,7 +2288,56 @@
     "herath2009",
     "beautement2008"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:1406",
+     "rank": 1,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "A message with one action, not several, is easier to act on straight away.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0708",
+     "rank": 2,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "Asking people to act now, with the action one click away, stops the advice being set aside.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0402",
+     "rank": 3,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Showing why the advice matters to the reader makes it worth acting on.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0907",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Time to act on the advice removes the \"later\" that turns into never.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -979,7 +2373,56 @@
     "kirlappos2014",
     "silic2014"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0910",
+     "rank": 1,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "An approved AI tool that does what people need removes a common reason to use public ones.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0409",
+     "rank": 2,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Explaining what happens to information pasted into public AI tools makes the rule make sense.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0303",
+     "rank": 3,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "A rule of thumb, \"if you would not post it publicly, do not paste it\", is easy to apply.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0909",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Blocking public AI tools while pointing to the approved one keeps work moving.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -1015,7 +2458,68 @@
     "kraemer2007",
     "padayachee2012"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:1402",
+     "rank": 1,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "A brief stop before sending interrupts autopilot, the moment a wrong recipient or attachment slips through.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0902",
+     "rank": 2,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "A short delay before the message leaves gives time to notice a mistake and recall it.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1003",
+     "rank": 3,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "Checking recipients before pressing send becomes automatic with a stable routine.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0701",
+     "rank": 4,
+     "driver": "Automatic motivation",
+     "fit": "caution",
+     "rationale": "A prompt when a message goes outside the organisation asks for a check at the right moment, but prompts are ignored once familiar.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0706",
+     "rank": 5,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "Varying the prompt keeps it from being ignored through habit.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -1047,7 +2551,56 @@
     "edmondson1999",
     "kraemer2007"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:1601",
+     "rank": 1,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "People report their own mistakes only when they trust they will not be blamed for reporting.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1404",
+     "rank": 2,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "Reducing the shame attached to security mistakes removes a common reason to hide them.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1606",
+     "rank": 3,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "A supportive response to the first report shows others it is safe.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1607",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "An amnesty window for earlier mistakes brings out what people have been hiding.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -1079,7 +2632,56 @@
     "posey2015",
     "wall2017"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:1601",
+     "rank": 1,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "People delay reporting a loss when they fear blame, so a no-blame promise speeds reports.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1602",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "One number or form to report a loss, at any hour, removes the search for where to go.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0103",
+     "rank": 3,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "An if-then plan, \"if my laptop is missing, I report before I search\", sets the order of actions.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0401",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Knowing that a quick report lets IT protect colleagues' data gives a reason not to wait.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -1116,7 +2718,68 @@
     "ferreira2015",
     "williams2018"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0304",
+     "rank": 1,
+     "driver": "Psychological capability",
+     "fit": "primary",
+     "rationale": "Knowing the signs of a call, text, QR code or chat approach lets people recognise it as one.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1502",
+     "rank": 2,
+     "driver": "Psychological capability",
+     "fit": "primary",
+     "rationale": "Defining exactly which approaches count, such as any unexpected request for codes or payment, makes the trigger clear.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1506",
+     "rank": 3,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Rehearsing realistic phone and chat pretexts makes them easier to spot under pressure.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1602",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "A one-step way to report approaches outside email removes the uncertainty about where to send them.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1503",
+     "rank": 5,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Checking through a known contact before acting defeats an approach that impersonates someone.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -1153,7 +2816,56 @@
     "posey2015",
     "padayachee2012"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0807",
+     "rank": 1,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Adding the access check to steps that already happen, such as a leaver form or a role change, makes it hard to forget.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1204",
+     "rank": 2,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Naming who must ask for removal, such as the line manager, means it is someone's job.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0704",
+     "rank": 3,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "A prompt at the moment someone leaves or moves asks for the action when it is relevant.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0803",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "A simple removal request makes it quicker than leaving access in place.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -1194,7 +2906,56 @@
     "ferreira2015",
     "kraemer2007"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:1502",
+     "rank": 1,
+     "driver": "Psychological capability",
+     "fit": "primary",
+     "rationale": "Defining the trigger, any approval request you did not start, makes it unmistakable.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1501",
+     "rank": 2,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "A rule decided in advance, \"not mine means deny and report\", removes judgement in the moment.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:0304",
+     "rank": 3,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Knowing how push-request floods work helps people see what is happening.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1512",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "After denying a request, one tap that reports it and hands it to the service desk gives a clear next step.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -1235,7 +2996,56 @@
     "ferreira2015",
     "posey2015"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0402",
+     "rank": 1,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Showing how attackers use what staff post makes the risk personal.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0407",
+     "rank": 2,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Real cases where public posts enabled an attack make the risk concrete.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0303",
+     "rank": 3,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "A rule of thumb about what never goes online, such as systems, suppliers and processes, is easy to apply.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0507",
+     "rank": 4,
+     "driver": "Social opportunity",
+     "fit": "supporting",
+     "rationale": "A team agreement on what is shared publicly sets the norm.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -1280,7 +3090,56 @@
     "kraemer2007",
     "padayachee2012"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0303",
+     "rank": 1,
+     "driver": "Psychological capability",
+     "fit": "primary",
+     "rationale": "A simple rule, \"never plug in what you did not bring, hand it to IT\", is easy to recall.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1502",
+     "rank": 2,
+     "driver": "Psychological capability",
+     "fit": "primary",
+     "rationale": "Defining the trigger, any unknown USB stick, cable or device, makes it clear when the rule applies.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1501",
+     "rank": 3,
+     "driver": "Automatic motivation",
+     "fit": "supporting",
+     "rationale": "Deciding in advance what to do with a found device removes curiosity in the moment.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:1602",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "An easy way to hand in a found device makes it the obvious thing to do.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -1312,7 +3171,56 @@
     "kraemer2007",
     "beautement2008"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:1003",
+     "rank": 1,
+     "driver": "Automatic motivation",
+     "fit": "primary",
+     "rationale": "Making a check of facts and sources part of the routine for any AI output makes it automatic.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0303",
+     "rank": 2,
+     "driver": "Psychological capability",
+     "fit": "primary",
+     "rationale": "A rule of thumb, \"treat AI output as a draft\", sets the right expectation.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0307",
+     "rank": 3,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Correcting the belief that fluent AI output is accurate makes checking feel necessary.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0302",
+     "rank": 4,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Showing an AI output that looks right but is wrong teaches what to check for.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -1344,7 +3252,56 @@
     "das2014b",
     "kirlappos2014"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0507",
+     "rank": 1,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "A team agreement on when to say AI helped makes disclosure the norm.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0503",
+     "rank": 2,
+     "driver": "Social opportunity",
+     "fit": "primary",
+     "rationale": "Champions who disclose their own AI use show it is normal and expected.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0807",
+     "rank": 3,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "A disclosure line in the document template piggybacks on a step people already take.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0409",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Explaining why disclosure matters makes the requirement make sense.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -1376,7 +3333,68 @@
     "kirlappos2014",
     "edmondson1999"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0304",
+     "rank": 1,
+     "driver": "Psychological capability",
+     "fit": "primary",
+     "rationale": "Knowing what unexpected AI behaviour looks like helps people recognise it.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1602",
+     "rank": 2,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "A one-step way to report an AI issue removes doubt about where to send it.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0307",
+     "rank": 3,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Correcting the belief that odd AI behaviour is normal makes it worth reporting.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1601",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "A no-blame promise covers people who report their own misuse.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1103",
+     "rank": 5,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Thanking a report that turns out to be harmless as warmly as a real one removes the fear of raising a false alarm.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   },
   {
@@ -1408,7 +3426,56 @@
     "bulgurcu2010",
     "herath2009"
    ],
-   "techniques": [],
+   "techniques": [
+    {
+     "technique": "SBCT:0907",
+     "rank": 1,
+     "driver": "Physical opportunity",
+     "fit": "primary",
+     "rationale": "Time set aside for training removes a common reason it is left incomplete.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0402",
+     "rank": 2,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "Showing how the training applies to the person's own role makes it worth doing.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1204",
+     "rank": 3,
+     "driver": "Reflective motivation",
+     "fit": "supporting",
+     "rationale": "Naming who checks completion for each role means someone follows it up.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1206",
+     "rank": 4,
+     "driver": "Reflective motivation",
+     "fit": "caution",
+     "rationale": "Removing access until training is done drives completion, but can feel punitive and breed resentment. Use sparingly.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    }
+   ],
    "status": "published"
   }
  ]

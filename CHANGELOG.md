@@ -8,6 +8,8 @@ Adds the Secure Behaviours (SB) catalogue: the security behaviours that the tech
 
 ### Added
 
+- Technique links for all 39 behaviours: 168 ranked links to 75 SBCT techniques, each with a COM-B driver, a fit (primary, supporting or caution) and its own link evidence. Most links are not assessed; links to brace techniques are proposed; the few phishing links that a field study bears on carry that study, and simulated phishing links carry its negative finding.
+
 - `data/secure-behaviours.json`: 39 secure behaviours in 6 domains, `SB:0101` to `SB:0608`, each with its actor, decision moment, who designs the moment, target, frequency, primary COM-B driver, contagion, whether a colleague can see it, threats (MITRE ATT&CK Enterprise v20 ids, where one clearly fits), measures and references. Each keeps its CyBehave Heroes id as `legacy_id`.
   - SBD:01 Authentication and access: `SB:0101` to `SB:0107`
   - SBD:02 Phishing and social engineering: `SB:0201` to `SB:0205`

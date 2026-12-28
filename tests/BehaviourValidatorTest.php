@@ -31,18 +31,9 @@ final class BehaviourValidatorTest extends TestCase
         $this->schema = json_decode((string) file_get_contents(Sbct::behaviourSchemaPath()), true, 512, JSON_THROW_ON_ERROR);
     }
 
-    /**
-     * Until the technique links are mapped, the only problems allowed are missing links.
-     * Once every behaviour is mapped this becomes: no problems at all.
-     */
-    public function testTheSuppliedDataPassesEveryRuleExceptTheLinksStillToMap(): void
+    public function testTheSuppliedDataPassesEveryRule(): void
     {
-        $unmapped = array_filter($this->behaviours['behaviours'], static fn (array $b): bool => $b['techniques'] === []);
-        $errors = $this->validate();
-        $others = array_filter($errors, static fn (string $e): bool => !str_contains($e, 'technique link(s). A published behaviour needs'));
-
-        self::assertSame([], array_values($others));
-        self::assertCount(count($unmapped), $errors);
+        self::assertSame([], $this->validate());
     }
 
     public function testAFullyMappedBehaviourPasses(): void
