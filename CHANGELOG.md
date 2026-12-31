@@ -18,6 +18,7 @@ Adds one technique and one secure behaviour, and two findings from the first mon
 - `SBCT:0904` Restrict the risky option: the caution adds that an imposed block can lower belief that the threat is real (Jin & Kay, 2026, online experiments). Its evidence status is unchanged.
 - The SB:0608 link to SBCT:1204 cites jin2026 and notes that mandating training without choice lowered belief in the threat. Its evidence status is unchanged.
 - The credit line names v1.2, and the ATT&CK source date is 2026-12-31.
+- 49 references are rewritten in APA 7 form from their Crossref records: every author (no "et al."), the volume, issue and pages or article number, and the full title. Two stray footnote marks in titles (bulgurcu2010, johnston2015) are removed. No reference key, DOI or URL changes. The four references with a URL and no DOI already listed every author and are unchanged.
 
 ### Deprecated
 
