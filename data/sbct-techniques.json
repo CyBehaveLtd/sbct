@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "CyBehave Secure Behaviour Change Techniques (SBCT)",
-  "version": "1.1.1",
-  "date": "2026-12-28",
+  "version": "1.2.0",
+  "date": "2026-12-31",
   "status": "Published. A living catalogue: techniques are tested and evaluated continually, and improvements are released as new versions.",
   "repository": "https://github.com/CyBehaveLtd/sbct",
   "author": "Andy Wood, CyBehave Ltd",
@@ -10,8 +10,8 @@
   "licence": "CC BY 4.0",
   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
   "copyright": "(c) 2026 CyBehave Ltd",
-  "cite_as": "Wood, A. (2026). Secure Behaviour Change Techniques (SBCT), version 1.1. CyBehave Ltd. https://cybehave.com/sbo. https://github.com/CyBehaveLtd/sbct",
-  "attribution_required": "Any use must credit: Secure Behaviour Change Techniques (SBCT) v1.1, (c) 2026 CyBehave Ltd, https://cybehave.com/sbo, licensed under CC BY 4.0. Say if you changed it.",
+  "cite_as": "Wood, A. (2026). Secure Behaviour Change Techniques (SBCT), version 1.2. CyBehave Ltd. https://cybehave.com/sbo. https://github.com/CyBehaveLtd/sbct",
+  "attribution_required": "Any use must credit: Secure Behaviour Change Techniques (SBCT) v1.2, (c) 2026 CyBehave Ltd, https://cybehave.com/sbo, licensed under CC BY 4.0. Say if you changed it.",
   "attribution": "Maps to, and extends, the Behaviour Change Technique Ontology and the Behaviour Change Intervention Ontology (Human Behaviour-Change Project, UCL), licensed CC BY 4.0. Definitions here are CyBehave's own. BCT Taxonomy v1 (Michie et al., 2013) is cross-referenced by code number only.",
   "source_versions": {
    "bcto": "http://humanbehaviourchange.org/ontology/bcto.owl/2026-11-10",
@@ -26,7 +26,7 @@
    "BCIO": "http://humanbehaviourchange.org/ontology/BCIO_"
   },
   "counts": {
-   "techniques": 131,
+   "techniques": 132,
    "groups": 17
   }
  },
@@ -70,7 +70,8 @@
     "SBCT:0304",
     "SBCT:0305",
     "SBCT:0306",
-    "SBCT:0307"
+    "SBCT:0307",
+    "SBCT:0308"
    ]
   },
   {
@@ -1268,6 +1269,55 @@
    "evidence": {
     "status": "not_assessed",
     "references": []
+   },
+   "status": "published"
+  },
+  {
+   "id": "SBCT:0308",
+   "label": "Inoculation against a manipulation technique",
+   "group": "SBCG:03",
+   "definition": "Forewarn people that a named manipulation technique will be used on them, show a weakened example, and explain how it works, before they meet it.",
+   "security_example": "A short video shows how false urgency is built into a message, using a harmless example, so staff recognise the technique in any lure.",
+   "intervention_class": "boost",
+   "com_b": [
+    "Psychological capability"
+   ],
+   "intervention_functions": [
+    "Education",
+    "Training"
+   ],
+   "moment_designer": "ambient",
+   "timing": [
+    "before"
+   ],
+   "typical_sources": [
+    "Security team",
+    "Programme lead or team",
+    "Security Champion"
+   ],
+   "champion_deliverable": true,
+   "shield_stage": "intervene",
+   "mapping": {
+    "match": "relatedMatch",
+    "bcto": [
+     {
+      "id": "BCIO:007052",
+      "label": "inform about antecedents BCT"
+     }
+    ],
+    "bcttv1": [
+     {
+      "code": "4.2"
+     }
+    ]
+   },
+   "cautions": null,
+   "evidence": {
+    "status": "component",
+    "references": [
+     "banas2010",
+     "vanderlinden2026"
+    ]
    },
    "status": "published"
   },
@@ -3220,7 +3270,7 @@
     ],
     "bcttv1": []
    },
-   "cautions": "If the legitimate need remains, people route round the block. Pair with SBCT:0910.",
+   "cautions": "If the legitimate need remains, people route round the block. Pair with SBCT:0910. An imposed block can also lower belief that the threat is real (Jin & Kay, 2026, online experiments): explain the reason (SBCT:0409) and keep a choice where you can.",
    "evidence": {
     "status": "not_assessed",
     "references": []
@@ -6618,6 +6668,16 @@
    "cite": "Das, S., Kim, T. H. J., Dabbish, L. A., & Hong, J. I. (2014). The effect of social influence on security sensitivity. SOUPS 2014.",
    "url": "https://www.usenix.org/conference/soups2014/proceedings/presentation/das",
    "read": "record checked against Crossref or the publisher page for this version; not re-read. Carried from the CyBehave Heroes behaviour catalogue."
+  },
+  "jin2026": {
+   "cite": "Jin, P., & Kay, A. C. (2026). Mandatory policies shape employees' beliefs in cybersecurity threats. Behavioral Science & Policy, 12, 31-36.",
+   "doi": "10.1177/23794607261507138",
+   "read": "abstract only"
+  },
+  "vanderlinden2026": {
+   "cite": "van der Linden, S., Louison-Lavoy, D., Blazer, N., Noble, N. S., & Roozenbeek, J. (2026). Prebunking misinformation techniques in social media feeds: Results from an Instagram field study. Harvard Kennedy School Misinformation Review.",
+   "doi": "10.37016/mr-2020-193",
+   "read": "not read in full"
   }
  }
 }
