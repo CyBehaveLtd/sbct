@@ -2,6 +2,28 @@
 
 Every release of Secure Behaviour Change Techniques (SBCT) is listed here, newest first. Each entry names the techniques added, reworded or deprecated, by id. Versions follow the rules in the [README](README.md#versions).
 
+## [1.2.0] - 2026-12-31
+
+Adds one technique and one secure behaviour, and two findings from the first monthly literature review. Everything else is unchanged.
+
+### Added
+
+- `SBCT:0308` Inoculation against a manipulation technique, a boost in SBCG:03 Knowledge and skills. It forewarns people about a named manipulation technique, such as false urgency, and shows a weakened example before they meet it. Evidence `component` (banas2010, vanderlinden2026), both outside security.
+- `SB:0206` Never paste and run commands a page or message gives you, in SBD:02 Phishing and social engineering, for fake fix and fake CAPTCHA lures (MITRE ATT&CK T1204.004). It links to SBCT:1501, SBCT:0304, SBCT:0308, SBCT:0904 and SBCT:1602, and cites ferreira2015 and williams2018 on persuasion in phishing. It has no `legacy_id`: there is no CyBehave Heroes behaviour for it yet.
+- Links from SB:0203 and SB:0205 to SBCT:0308, both supporting and not assessed.
+- References `jin2026` and `vanderlinden2026`, each checked against Crossref.
+
+### Changed
+
+- `SBCT:0904` Restrict the risky option: the caution adds that an imposed block can lower belief that the threat is real (Jin & Kay, 2026, online experiments). Its evidence status is unchanged.
+- The SB:0608 link to SBCT:1204 cites jin2026 and notes that mandating training without choice lowered belief in the threat. Its evidence status is unchanged.
+- The credit line names v1.2, and the ATT&CK source date is 2026-12-31.
+- 49 references are rewritten in APA 7 form from their Crossref records: every author (no "et al."), the volume, issue and pages or article number, and the full title. Two stray footnote marks in titles (bulgurcu2010, johnston2015) are removed. No reference key, DOI or URL changes. The four references with a URL and no DOI already listed every author and are unchanged.
+
+### Deprecated
+
+- None.
+
 ## [1.1.1] - 2026-12-28
 
 Moves the catalogue's web address to https://cybehave.com/sbo, the one page that now holds the techniques and the secure behaviours. The old addresses, /sbct and /secure-behaviours, redirect there. No technique, behaviour, link or field changes.

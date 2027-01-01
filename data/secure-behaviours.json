@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Secure Behaviours (SB): a catalogue of secure behaviours for Secure Behaviour Change Techniques (SBCT)",
-  "version": "1.1.1",
-  "date": "2026-12-28",
+  "version": "1.2.0",
+  "date": "2026-12-31",
   "status": "Published. A living catalogue: behaviours and their technique links are reviewed and evaluated continually, and improvements are released as new versions.",
   "repository": "https://github.com/CyBehaveLtd/sbct",
   "author": "Andy Wood, CyBehave Ltd",
@@ -10,10 +10,10 @@
   "licence": "CC BY 4.0",
   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
   "copyright": "(c) 2026 CyBehave Ltd",
-  "cite_as": "Wood, A. (2026). Secure Behaviour Change Techniques (SBCT), version 1.1. CyBehave Ltd. https://cybehave.com/sbo. https://github.com/CyBehaveLtd/sbct",
-  "attribution_required": "Any use must credit: Secure Behaviour Change Techniques (SBCT) v1.1, (c) 2026 CyBehave Ltd, https://cybehave.com/sbo, licensed under CC BY 4.0. Say if you changed it.",
+  "cite_as": "Wood, A. (2026). Secure Behaviour Change Techniques (SBCT), version 1.2. CyBehave Ltd. https://cybehave.com/sbo. https://github.com/CyBehaveLtd/sbct",
+  "attribution_required": "Any use must credit: Secure Behaviour Change Techniques (SBCT) v1.2, (c) 2026 CyBehave Ltd, https://cybehave.com/sbo, licensed under CC BY 4.0. Say if you changed it.",
   "source_versions": {
-   "attack": "MITRE ATT&CK Enterprise v20, as served on https://attack.mitre.org on 2026-12-28",
+   "attack": "MITRE ATT&CK Enterprise v20, as served on https://attack.mitre.org on 2026-12-31",
    "heroes_catalogue": "CyBehave Heroes behaviour catalogue CYB-BHV-001 to CYB-BHV-039, as on 2026-12-28"
   },
   "prefixes": {
@@ -25,7 +25,7 @@
   "references": "References are keys into the references of sbct-techniques.json, one shared list for the whole release.",
   "counts": {
    "domains": 6,
-   "behaviours": 39
+   "behaviours": 40
   }
  },
  "domains": [
@@ -52,7 +52,8 @@
     "SB:0202",
     "SB:0203",
     "SB:0204",
-    "SB:0205"
+    "SB:0205",
+    "SB:0206"
    ]
   },
   {
@@ -851,8 +852,20 @@
      }
     },
     {
+     "technique": "SBCT:0308",
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Seeing how urgency, fear and authority are used to rush people makes the pressure easier to name and resist.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     },
+     "rank": 4
+    },
+    {
      "technique": "SBCT:0702",
-     "rank": 4,
+     "rank": 5,
      "driver": "Automatic motivation",
      "fit": "caution",
      "rationale": "On email, a warning on outside messages can add a moment of doubt. It cannot be relied on, because attackers copy banners.",
@@ -866,7 +879,7 @@
     },
     {
      "technique": "SBCT:1002",
-     "rank": 5,
+     "rank": 6,
      "driver": "Automatic motivation",
      "fit": "caution",
      "rationale": "Simulations can rehearse the pause, but large field studies found little or no benefit from typical phishing training.",
@@ -2778,6 +2791,116 @@
       "references": [],
       "note": "Brace is a proposed class of intervention, not yet tested."
      }
+    },
+    {
+     "technique": "SBCT:0308",
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Recognising the manipulation technique, not only the channel, helps people spot a new kind of approach.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     },
+     "rank": 6
+    }
+   ],
+   "status": "published"
+  },
+  {
+   "id": "SB:0206",
+   "legacy_id": null,
+   "label": "Never paste and run commands a page or message gives you",
+   "definition": "Do not copy a command from a web page, pop-up, email or chat into Run, a terminal or PowerShell. Close the page and report it.",
+   "domain": "SBD:02",
+   "actor": "everyone",
+   "decision_moment": "A page, CAPTCHA, error or support contact asks you to paste and run a command to continue or fix something",
+   "moment_designer": "adversary",
+   "target": "Instructions to run pasted commands",
+   "frequency": "triggered",
+   "primary_driver": "Psychological capability",
+   "contagion": "simple",
+   "peer_observable": false,
+   "threats": [
+    {
+     "id": "T1204.004",
+     "label": "User Execution: Malicious Copy and Paste"
+    }
+   ],
+   "measures": [
+    {
+     "label": "Run box, terminal or PowerShell started from a browser on standard user devices",
+     "type": "telemetry"
+    },
+    {
+     "label": "Reports of pages or messages asking people to run a command",
+     "type": "records"
+    }
+   ],
+   "references": [
+    "ferreira2015",
+    "williams2018"
+   ],
+   "techniques": [
+    {
+     "technique": "SBCT:1501",
+     "rank": 1,
+     "driver": "Reflective motivation",
+     "fit": "primary",
+     "rationale": "A rule decided in advance, that no page or support contact ever needs you to paste a command, settles the moment before it comes.",
+     "link_evidence": {
+      "status": "proposed",
+      "references": [],
+      "note": "Brace is a proposed class of intervention, not yet tested."
+     }
+    },
+    {
+     "technique": "SBCT:0304",
+     "rank": 2,
+     "driver": "Psychological capability",
+     "fit": "primary",
+     "rationale": "Knowing that an instruction to press Win+R or open a terminal is itself the warning sign lets people stop.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0308",
+     "rank": 3,
+     "driver": "Psychological capability",
+     "fit": "supporting",
+     "rationale": "Showing a harmless fake CAPTCHA fix in advance helps people recognise the trick in its next form.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:0904",
+     "rank": 4,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "Blocking Run and PowerShell for standard users removes the means, where nobody needs them for work.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
+    },
+    {
+     "technique": "SBCT:1602",
+     "rank": 5,
+     "driver": "Physical opportunity",
+     "fit": "supporting",
+     "rationale": "A one-step way to report the page means the next person to meet it is protected too.",
+     "link_evidence": {
+      "status": "not_assessed",
+      "references": [],
+      "note": null
+     }
     }
    ],
    "status": "published"
@@ -3459,8 +3582,10 @@
      "rationale": "Naming who checks completion for each role means someone follows it up.",
      "link_evidence": {
       "status": "not_assessed",
-      "references": [],
-      "note": null
+      "references": [
+       "jin2026"
+      ],
+      "note": "Mandating training without choice lowered belief in the threat in online experiments; letting people choose how to complete it reduced this (Jin & Kay, 2026). Belief, not completion, was measured."
      }
     },
     {

@@ -127,7 +127,7 @@ The data and the documents are licensed under the [Creative Commons Attribution 
 
 Wherever you use or share technique content, including in an export, a report or an API response, include this credit:
 
-> Secure Behaviour Change Techniques (SBCT) v1.1, (c) 2026 CyBehave Ltd, https://cybehave.com/sbo, licensed under CC BY 4.0.
+> Secure Behaviour Change Techniques (SBCT) v1.2, (c) 2026 CyBehave Ltd, https://cybehave.com/sbo, licensed under CC BY 4.0.
 
 Say if you changed it. To cite SBCT, use [CITATION.cff](CITATION.cff) or the "Cite this repository" button on GitHub.
 
